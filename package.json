@@ -1,0 +1,24 @@
+{
+  "name": "sint-3d",
+  "private": true,
+  "type": "module",
+  "description": "Free 3D models, ready for games and the web",
+  "license": "MIT",
+  "scripts": {
+    "light": "node tools/make-light.mjs",
+    "catalog": "node tools/catalog.mjs",
+    "check": "node tools/check.mjs",
+    "site": "esbuild site/src/page.js --bundle --minify --format=esm --legal-comments=eof --target=es2022 --outfile=site/page.js",
+    "web": "node tools/make-web.mjs"
+  },
+  "devDependencies": {
+    "@gltf-transform/core": "^4.5.1",
+    "@gltf-transform/extensions": "^4.5.1",
+    "@gltf-transform/functions": "^4.5.1",
+    "esbuild": "^0.28.2",
+    "gltf-validator": "^2.0.0-dev.3.10",
+    "meshoptimizer": "^1.3.0",
+    "sharp": "^0.35.6",
+    "three": "^0.188.0"
+  }
+}

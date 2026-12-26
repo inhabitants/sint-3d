@@ -1,0 +1,252 @@
+{
+  "name": "Little Worlds",
+  "slug": "little-worlds",
+  "credit": {
+    "name": "Sint.fyi",
+    "url": "https://github.com/inhabitants/sint-3d"
+  },
+  "style": {
+    "name": "Sint Isometric",
+    "url": "https://civitai.com/models/3054567"
+  },
+  "items": [
+    {
+      "slug": "cherry-blossom-shrine",
+      "title": "Cherry Blossom Shrine",
+      "kind": "building",
+      "line": "A small shrine with a red torii gate, two stone lanterns and a cherry tree in bloom.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/9cb474f8-c1c8-44d6-9deb-05c2a9544bbf"
+    },
+    {
+      "slug": "mushroom-house",
+      "title": "Mushroom House",
+      "kind": "building",
+      "line": "A home inside a giant red mushroom, round door, round windows and a lantern by the step.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/b813ecb6-ffa8-4eb8-a48c-275301d02fb7"
+    },
+    {
+      "slug": "little-steam-locomotive",
+      "title": "Little Steam Locomotive",
+      "kind": "vehicle",
+      "line": "A small green steam engine with brass trim and a coal tender, on its own piece of track.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/71760068-ea5e-4bd9-acca-f70cfa0c6164"
+    },
+    {
+      "slug": "fruit-market-stall",
+      "title": "Fruit Market Stall",
+      "kind": "building",
+      "line": "A striped awning over crates of apples, oranges and melons, a brass scale hanging in front.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/9ae07934-aede-426e-871d-71640c7b9104"
+    },
+    {
+      "slug": "snowy-toy-workshop",
+      "title": "Snowy Toy Workshop",
+      "kind": "building",
+      "line": "A cabin under snow with toy soldiers and a rocking horse waiting on the porch.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/158c95dd-ffe6-439f-ade7-eb7a661c39b4"
+    },
+    {
+      "slug": "starry-wizard-tower",
+      "title": "Starry Wizard Tower",
+      "kind": "building",
+      "line": "A crooked stone tower under a blue cone roof painted with stars, a telescope on the balcony.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/08b5e9b4-288a-4adb-9c94-d5857c82f564"
+    },
+    {
+      "slug": "keepers-lighthouse",
+      "title": "Keeper's Lighthouse",
+      "kind": "building",
+      "line": "A striped lighthouse on a rocky islet, the keeper's cottage and a small dock at its foot.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/e7d7f9e7-02b5-4516-8d3b-2408a87e535e"
+    },
+    {
+      "slug": "windmill-bakery",
+      "title": "Windmill Bakery",
+      "kind": "building",
+      "line": "A stone windmill with a bakery at its foot, bread in the window and flour sacks on the cart.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/39e77286-d96c-4f71-a543-a8ff84f7a524"
+    },
+    {
+      "slug": "hill-of-mailboxes",
+      "title": "The Hill of Mailboxes",
+      "kind": "country",
+      "line": "There are more mailboxes than houses, and every one of them is full.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/2a7fa772-9cd8-433e-a366-57bb0e8d013a"
+    },
+    {
+      "slug": "bridge-nobody-crosses-first",
+      "title": "The Bridge Nobody Crosses First",
+      "kind": "country",
+      "line": "The bridge is finished. Each side is waiting for the other to cross first.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/9fd107af-1401-4d06-8ee7-79b370c01648"
+    },
+    {
+      "slug": "orchard-of-books",
+      "title": "The Orchard of Books",
+      "kind": "country",
+      "line": "Books here are planted. The library bears fruit in autumn.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/656a3a12-b23b-4713-96ff-7dce501f42ef"
+    },
+    {
+      "slug": "street-of-noon-lanterns",
+      "title": "The Street of Noon Lanterns",
+      "kind": "country",
+      "line": "The lanterns are lit at noon and put out at night.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/e2fc9617-1aa0-4b07-80e9-cb8a5e6141c0"
+    },
+    {
+      "slug": "square-of-small-clouds",
+      "title": "The Square of Small Clouds",
+      "kind": "country",
+      "line": "The clouds here live under the umbrellas.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/43c3e84f-8d53-4189-bc5a-1c990257d46e"
+    },
+    {
+      "slug": "village-of-rooftops",
+      "title": "The Village of Rooftops",
+      "kind": "country",
+      "line": "People here live on the roofs. The houses belong to the furniture.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/39c788d9-517c-4e36-9def-aaac95f4434b"
+    },
+    {
+      "slug": "square-of-clocks",
+      "title": "The Square of Clocks",
+      "kind": "country",
+      "line": "Every house keeps its own clock, and none of them agrees with the tower.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/a0b91413-c7bb-487b-bb41-a102c33d7508"
+    },
+    {
+      "slug": "high-harbor",
+      "title": "The High Harbor",
+      "kind": "country",
+      "line": "The boats here never touch the water, and the anchor is what keeps them from rising.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/5c60de8f-02b3-450f-85e2-1cfb2774a546"
+    },
+    {
+      "slug": "village-of-windows",
+      "title": "The Village of Windows",
+      "kind": "country",
+      "line": "The doors are there, and nobody uses them. Every house has its own ladder up to the window.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/32378117-d4d6-4d79-a236-1325192fe546"
+    },
+    {
+      "slug": "little-galleon",
+      "title": "Little Galleon",
+      "kind": "vehicle",
+      "line": "A small pirate galleon with three masts, cream sails, a red flag and a lantern at the stern.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/780cadfa-ef54-49f9-a32b-a3253f8d1e8e"
+    },
+    {
+      "slug": "snow-fort",
+      "title": "Snow Fort",
+      "kind": "building",
+      "line": "A little castle of packed snow with a wooden gate, a flag, a pile of snowballs and a sled.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/007f7dd0-40bd-4d53-ada9-a6bb1f3d3dd9"
+    },
+    {
+      "slug": "dwarven-forge",
+      "title": "Dwarven Forge",
+      "kind": "building",
+      "line": "A forge carved into the rock, the furnace glowing behind the arch, anvil and hammer at the door.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/4c32a6f1-8276-40e6-9da1-194b0afc9e37"
+    },
+    {
+      "slug": "gingerbread-house",
+      "title": "Gingerbread House",
+      "kind": "building",
+      "line": "Icing trim, candy roof tiles under snow, gumdrop lights and a candy cane by the door.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/0a06aaa9-2f06-42c6-a950-2f18ccca958a"
+    },
+    {
+      "slug": "cargo-balloon",
+      "title": "Cargo Balloon",
+      "kind": "vehicle",
+      "line": "A striped hot air balloon hauling crates, with a brass telescope in the basket.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/fadd6960-7198-450f-b9dc-aa89f4daa670"
+    },
+    {
+      "slug": "crooked-alchemist",
+      "title": "The Crooked Alchemist",
+      "kind": "building",
+      "line": "A narrow leaning shop with a purple roof, potion shelves by the door and a cauldron bubbling outside.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/67ec2d15-4e3d-4af7-8a4c-e4750ff7e162"
+    },
+    {
+      "slug": "oak-treehouse",
+      "title": "Oak Treehouse",
+      "kind": "building",
+      "line": "A cabin in an old oak, rope ladder, rope bridge to the lookout and lanterns in the branches.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/13066d3b-8d5e-4cdc-898c-8117988d4436"
+    },
+    {
+      "slug": "floating-lighthouse-isle",
+      "title": "Floating Lighthouse Isle",
+      "kind": "building",
+      "line": "A white lighthouse with a red cap, two pines and a stream that runs off the edge of its floating rock.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/29640962-449f-4ab5-8443-6c96eb5b7e2b"
+    },
+    {
+      "slug": "blue-roof-wizard-tower",
+      "title": "Blue-Roof Wizard Tower",
+      "kind": "building",
+      "line": "A pale stone tower with a tiled blue roof, three spires and lit windows, on a mossy base with steps.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/63fd82fd-a5fc-4a68-8cf0-a857e0394564"
+    },
+    {
+      "slug": "ladder-fire-truck",
+      "title": "Ladder Fire Truck",
+      "kind": "vehicle",
+      "line": "A red fire truck with a long steel ladder, blue lights and a hose reel at the back.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/83b0cd38-8a52-43c7-b613-81bc0b248fad"
+    },
+    {
+      "slug": "orange-cargo-shuttle",
+      "title": "Orange Cargo Shuttle",
+      "kind": "vehicle",
+      "line": "A stubby orange ship standing on four landing legs, two side engines and one big thruster.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/ec0a3873-5017-49de-8fbc-c0836dfa5985"
+    },
+    {
+      "slug": "isometric-knight",
+      "title": "Isometric Knight",
+      "kind": "character",
+      "line": "Full plate, a round shield, a short sword and a blue tabard with orange trim.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/c62cb5db-d763-4c00-85dd-f52f64815dec"
+    },
+    {
+      "slug": "little-green-dragon",
+      "title": "Little Green Dragon",
+      "kind": "character",
+      "line": "A small green dragon with orange horns, short wings and the look of someone who was just told no.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/1da24db5-7fb5-40ce-8a7e-c4b85f33fafd"
+    },
+    {
+      "slug": "teapot-tortoise",
+      "title": "Teapot Tortoise",
+      "kind": "character",
+      "line": "A tortoise carrying a blue and white porcelain teapot for a shell. The tea is still hot.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/1f8afdf0-8574-4270-bfbb-18a9ddc284d8"
+    },
+    {
+      "slug": "lantern-beetle",
+      "title": "Lantern Beetle",
+      "kind": "character",
+      "line": "A brass beetle with a lit lantern on its back, standing over a mossy stone.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/be5ecc93-e03c-4d41-89d1-32522402c861"
+    },
+    {
+      "slug": "gramophone-frog",
+      "title": "Gramophone Frog",
+      "kind": "character",
+      "line": "A frog with jointed wooden arms and a leather harness, sitting on stones and playing a small brass horn.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/5713e653-ac66-4c86-ab8b-60d576d9b9d9"
+    },
+    {
+      "slug": "cherry-blossom-bonsai",
+      "title": "Cherry Blossom Bonsai",
+      "kind": "nature",
+      "line": "A bonsai in full pink bloom, its bent trunk set in a ring of stones.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/c7f93a3d-a93f-4241-bcc1-81f8d586f7b7"
+    }
+  ]
+}

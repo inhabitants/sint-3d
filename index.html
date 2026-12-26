@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en" data-mode="day">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sint 3D: free little worlds for games and the web</title>
+<meta name="description" content="Free 3D models as light GLB files: floating countries, tiny buildings, vehicles and creatures. Commercial use is fine, credit is one line.">
+<meta name="theme-color" content="#8CC4EA">
+<meta property="og:title" content="Sint 3D: free little worlds">
+<meta property="og:description" content="Free 3D models as light GLB files. Commercial use is fine, credit is one line.">
+<meta property="og:image" content="https://inhabitants.github.io/sint-3d/site/img/banner.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="packs/little-worlds/previews/mushroom-house.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Grandstander:wght@500;800&family=Atkinson+Hyperlegible+Next:wght@400;600&display=swap" rel="stylesheet">
+<script>
+  // Night follows the visitor's system, and the switch on the page wins over it.
+  document.documentElement.dataset.mode = localStorage.getItem("mode") || (matchMedia("(prefers-color-scheme: dark)").matches ? "night" : "day");
+</script>
+<style>
+  /* The page is one sky. The pieces float in it with no cards or frames around them, and night
+     is the same sky with the sun out: the page changes colour and the 3D lights change with it. */
+  :root{
+    --sky:#8CC4EA; --high:#6FB1E0; --ink:#0F2A44; --soft:#1E4566; --cloud:#F3FAFF; --on-cloud:#0F2A44; --sun:#FFD23F; --on-sun:#2B2100;
+    --title:"Grandstander","Comic Neue","Trebuchet MS",sans-serif;
+    --text:"Atkinson Hyperlegible Next","Atkinson Hyperlegible",Verdana,sans-serif;
+    --side:clamp(18px,5vw,72px);
+    color-scheme:light;
+  }
+  [data-mode=night]{
+    --sky:#17264A; --high:#101B38; --ink:#EAF2FF; --soft:#B4C6E8; --cloud:#24396B; --on-cloud:#EAF2FF; --sun:#FFD23F; --on-sun:#2B2100;
+    color-scheme:dark;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:linear-gradient(var(--high),var(--sky) 100vh);background-color:var(--sky);color:var(--ink);font:400 18px/1.55 var(--text);transition:background-color .5s}
+  h1,h2,p,ul,dl,dd,figure{margin:0;padding:0}
+  h1,h2,h3{font-family:var(--title);font-weight:800;text-wrap:balance}
+  a{color:inherit;text-underline-offset:.2em}
+  button{font:inherit;color:inherit;cursor:pointer}
+  :focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:6px}
+  [hidden]{display:none!important}
+
+  .hero{position:relative;height:100svh;min-height:600px;overflow:hidden}
+  .hero canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:grab}
+  .hero canvas:active{cursor:grabbing}
+  .pitch{position:relative;pointer-events:none;padding:clamp(20px,5vh,56px) var(--side) 0;max-width:640px}
+  .pitch a{pointer-events:auto}
+  h1{font-size:clamp(3.4rem,9vw,7.2rem);line-height:.86;letter-spacing:-.03em}
+  .pitch p{margin:22px 0 26px;font-size:clamp(1.05rem,1.5vw,1.3rem);line-height:1.45;max-width:30ch}
+  .go{display:inline-block;background:var(--sun);color:var(--on-sun);font-weight:600;text-decoration:none;padding:13px 22px 12px;border-radius:14px}
+  .go:hover{filter:brightness(1.06)}
+  .hero .name{position:absolute;right:var(--side);bottom:28px;pointer-events:none;max-width:34ch;background:var(--cloud);color:var(--on-cloud);border-radius:14px;padding:10px 16px 9px;line-height:1.4}
+  .hero .name b{display:block;font:800 1.5rem/1.1 var(--title)}
+  .switch{position:absolute;z-index:2;top:max(16px,env(safe-area-inset-top));right:var(--side);background:var(--cloud);color:var(--on-cloud);border:0;border-radius:14px;padding:10px 16px 9px;font-weight:600}
+
+  .group{padding:clamp(48px,9vh,110px) var(--side) 0}
+  h2{font-size:clamp(1.9rem,4vw,3rem);line-height:1;letter-spacing:-.02em}
+  .group>p{margin-top:12px;max-width:52ch;color:var(--soft)}
+  .shelf{list-style:none;display:grid;gap:8px 20px;margin-top:20px;grid-template-columns:repeat(auto-fill,minmax(min(46%,190px),1fr))}
+  .shelf.wide{grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:28px 32px}
+  .piece{display:block;width:100%;padding:0 0 10px;background:none;border:0;text-align:left}
+  .piece img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:contain;transition:transform .25s}
+  .piece:hover img{transform:translateY(-6px)}
+  .piece b{display:block;font-weight:600;line-height:1.25}
+  .wide .piece b{font:800 1.3rem/1.15 var(--title)}
+  .piece span{display:block;margin-top:5px;color:var(--soft);font-size:1rem;line-height:1.4;max-width:34ch}
+
+  .use{margin:clamp(64px,12vh,140px) var(--side) 0;display:grid;gap:36px clamp(28px,6vw,90px);grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
+  .use p{margin-top:12px;max-width:50ch}
+  .credit{display:flex;gap:10px;align-items:stretch;margin-top:16px;flex-wrap:wrap}
+  .credit code{flex:1 1 260px;background:var(--cloud);color:var(--on-cloud);font:400 1rem/1.45 var(--text);padding:12px 16px;border-radius:14px;overflow-wrap:anywhere}
+  .plain{background:var(--cloud);color:var(--on-cloud);border:0;border-radius:14px;padding:10px 16px 9px;font-weight:600}
+  footer{padding:clamp(56px,10vh,110px) var(--side) 40px;display:flex;flex-wrap:wrap;gap:8px 28px;color:var(--soft)}
+
+  dialog{width:min(1120px,calc(100vw - 24px));height:min(740px,calc(100dvh - 24px));max-width:none;max-height:none;padding:0;border:0;border-radius:28px;background:linear-gradient(var(--high),var(--sky));color:var(--ink);overflow:hidden}
+  dialog::backdrop{background:rgb(8 20 40/.55)}
+  .open{display:grid;height:100%;grid-template-columns:1.6fr 1fr}
+  .turn{position:relative;min-height:0;min-width:0}
+  .turn canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
+  .wait{position:absolute;left:0;right:0;bottom:24px;text-align:center}
+  .facts{padding:72px 32px 28px;display:flex;flex-direction:column;gap:16px;overflow:auto}
+  .facts h2{font-size:2.1rem;outline:0}
+  .files{display:grid;gap:10px;margin-top:4px}
+  .files a{display:block;text-decoration:none;background:var(--cloud);color:var(--on-cloud);border-radius:14px;padding:12px 16px}
+  .files a.first{background:var(--sun);color:var(--on-sun)}
+  .files b{display:block;font-weight:600}
+  .tools{display:flex;flex-wrap:wrap;gap:8px 20px}
+  .tools label{display:flex;gap:8px;align-items:center;cursor:pointer}
+  .tools input{width:20px;height:20px;accent-color:var(--sun)}
+  .x{position:absolute;z-index:3;top:18px;right:18px}
+  @media (max-width:760px){
+    .open{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) auto}
+    .facts{padding:4px 20px 20px;gap:10px;max-height:56dvh}
+    .facts h2{font-size:1.6rem}
+    .hero .name{left:var(--side);right:170px;text-align:left}
+    .switch{top:auto;bottom:28px}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <canvas id="world" aria-label="Nine small floating countries you can turn by dragging"></canvas>
+  <button class="switch" id="mode" type="button"></button>
+  <div class="pitch">
+    <h1>Little Worlds</h1>
+    <p id="lead">Free 3D models for your game, site or film. Commercial use is fine. Credit is one line.</p>
+    <a class="go" href="https://github.com/inhabitants/sint-3d/archive/refs/heads/main.zip">Download everything</a>
+  </div>
+  <p class="name" id="name" aria-live="polite">Drag to turn. Pick a country to open it.</p>
+</header>
+
+<main id="shelves"></main>
+
+<section class="use" aria-label="How to use the models">
+  <div>
+    <h2>Credit</h2>
+    <p>Put this line in your credits, your page or your video description. It is also written inside every file.</p>
+    <div class="credit"><code id="line"></code><button class="plain" id="copy" type="button">Copy credit</button></div>
+  </div>
+  <div>
+    <h2>In your engine</h2>
+    <p>Each piece is a GLB with one mesh and one material: color, normal, roughness and metalness. Blender, Godot, Unreal and three.js read it as is; Unity needs the glTFast package. The origin sits on the ground, at the center, and one unit is about the longest side, so scale it to your scene.</p>
+  </div>
+  <div>
+    <h2>Made with AI</h2>
+    <p>The images came from our own style model, <a href="https://civitai.com/models/3054567">Sint Isometric</a>. <a href="https://studio.tripo3d.ai/profile/borderless">Tripo</a> turned them into 3D. We picked the pieces, brought them down from about five million triangles and looked at every one.</p>
+  </div>
+</section>
+
+<footer>
+  <a href="https://github.com/inhabitants/sint-3d">GitHub</a>
+  <a href="catalog.json">catalog.json</a>
+  <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
+  <span>Sint.fyi</span>
+</footer>
+
+<dialog id="dialog" aria-labelledby="title">
+  <button class="plain x" id="close" type="button">Close</button>
+  <div class="open">
+    <div class="turn"><canvas id="turn"></canvas><p class="wait" id="wait" role="status"></p></div>
+    <div class="facts">
+      <h2 id="title" tabindex="-1" autofocus></h2>
+      <p id="story"></p>
+      <div class="files">
+        <a class="first" id="full" download><b>Download GLB</b><span></span></a>
+        <a id="lite" download><b>Download lite GLB</b><span></span></a>
+      </div>
+      <div class="tools">
+        <label><input type="checkbox" id="seeLite"> Show lite</label>
+        <label><input type="checkbox" id="wires"> Show wireframe</label>
+      </div>
+      <a id="tripo">Open on Tripo</a>
+    </div>
+  </div>
+</dialog>
+<script type="module" src="site/page.js"></script>
+</body>
+</html>

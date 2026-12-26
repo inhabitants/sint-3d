@@ -1,0 +1,801 @@
+{
+  "license": "CC-BY-4.0",
+  "packs": [
+    {
+      "name": "Little Worlds",
+      "slug": "little-worlds",
+      "credit": {
+        "name": "Sint.fyi",
+        "url": "https://github.com/inhabitants/sint-3d"
+      },
+      "style": {
+        "name": "Sint Isometric",
+        "url": "https://civitai.com/models/3054567"
+      },
+      "items": [
+        {
+          "slug": "cherry-blossom-shrine",
+          "title": "Cherry Blossom Shrine",
+          "kind": "building",
+          "line": "A small shrine with a red torii gate, two stone lanterns and a cherry tree in bloom.",
+          "tripo": "https://studio.tripo3d.ai/3d-model/9cb474f8-c1c8-44d6-9deb-05c2a9544bbf",
+          "size": [
+            0.783,
+            0.839,
+            0.979
+          ],
+          "full": {
+            "file": "packs/little-worlds/models/cherry-blossom-shrine.glb",
+            "triangles": 49994,
+            "bytes": 3959224
+          },
+          "lite": {
+            "file": "packs/little-worlds/models/cherry-blossom-shrine.lite.glb",
+            "triangles": 15894,
+            "bytes": 1412452
+          },
+          "preview": "packs/little-worlds/previews/cherry-blossom-shrine.webp"
+        },
+        {
+          "slug": "mushroom-house",
+          "title": "Mushroom House",
+          "kind": "building",
+          "line": "A home inside a giant red mushroom, round door, round windows and a lantern by the step.",
+          "tripo": "https://studio.tripo3d.ai/3d-model/b813ecb6-ffa8-4eb8-a48c-275301d02fb7",
+          "size": [
+            0.954,
+            0.981,
+            0.884
+          ],
+          "full": {
+            "file": "packs/little-worlds/models/mushroom-house.glb",
+            "triangles": 50000,
+            "bytes": 2414920
+          },
+          "lite": {
+            "file": "packs/little-worlds/models/mushroom-house.lite.glb",
+            "triangles": 11994,
+            "bytes": 745580
+          },
+          "preview": "packs/little-worlds/previews/mushroom-house.webp"
+        },
+        {
+          "slug": "little-steam-locomotive",
+          "title": "Little Steam Locomotive",
+          "kind": "vehicle",
+          "line": "A small green steam engine with brass trim and a coal tender, on its own piece of track.",
+          "tripo": "https://studio.tripo3d.ai/3d-model/71760068-ea5e-4bd9-acca-f70cfa0c6164",
+          "size": [
+            0.981,
+            0.735,
+            0.4
+          ],
+          "full": {
+            "file": "packs/little-worlds/models/little-steam-locomotive.glb",
+            "triangles": 50000,
+            "bytes": 3367256
+          },
+          "lite": {
+            "file": "packs/little-worlds/models/little-steam-locomotive.lite.glb",
+            "triangles": 12000,
+            "bytes": 1067244
+          },
+          "preview": "packs/little-worlds/previews/little-steam-locomotive.webp"
+        },
+        {
+          "slug": "fruit-market-stall",
+          "title": "Fruit Market Stall",
+          "kind": "building",
+          "line": "A striped awning over crates of apples, oranges and melons, a brass scale hanging in front.",
+          "tripo": "https://studio.tripo3d.ai/3d-model/9ae07934-aede-426e-871d-71640c7b9104",
+          "size": [
+            0.87,
+            0.981,
+            0.89
+          ],
+          "full": {
+            "file": "packs/little-worlds/models/fruit-market-stall.glb",
+            "triangles": 50000,
+            "bytes": 2895836
+          },
+          "lite": {
+            "file": "packs/little-worlds/models/fruit-market-stall.lite.glb",
+            "triangles": 11990,
+            "bytes": 927540
+          },
+          "preview": "packs/little-worlds/previews/fruit-market-stall.webp"
+        },
+        {
+          "slug": "snowy-toy-workshop",
+          "title": "Snowy Toy Workshop",
+          "kind": "building",
+          "line": "A cabin under snow with toy soldiers and a rocking horse waiting on the porch.",
+          "tripo": "https://studio.tripo3d.ai/3d-model/158c95dd-ffe6-439f-ade7-eb7a661c39b4",
+          "size": [
+            0.927,
+            0.981,
+            0.904
+          ],
+          "full": {
+            "file": "packs/little-worlds/models/snowy-toy-workshop.glb",
+            "triangles": 49998,
+            "bytes": 2805100
+          },
+          "lite": {
+            "file": "packs/little-worlds/models/snowy-toy-workshop.lite.glb",
+            "triangles": 11998,
+            "bytes": 868796
+          },
+          "preview": "packs/little-worlds/previews/snowy-toy-workshop.webp"
+        },
+        {
+          "slug": "starry-wizard-tower",
+          "title": "Starry Wizard Tower",
+          "kind": "building",
+          "line": "A crooked stone tower under a blue cone roof painted with stars, a telescope on the balcony.",
+          "tripo": "https://studio.tripo3d.ai/3d-model/08b5e9b4-288a-4adb-9c94-d5857c82f564",
+          "size": [
+            0.451,
+            0.981,
+            0.388
+          ],
+          "full": {
+            "file": "packs/little-worlds/models/starry-wizard-tower.glb",
+            "triangles": 49990,
+            "bytes": 3246204
+          },
+          "lite": {
+            "file": "packs/little-worlds/models/starry-wizard-tower.lite.glb",
+            "triangles": 11994,
+            "bytes": 1002748
+          },
+          "preview": "packs/little-worlds/previews/starry-wizard-tower.webp"
+        },
+        {
+          "slug": "keepers-lighthouse",
+          "title": "Keeper's Lighthouse",
+          "kind": "building",
+          "line": "A striped lighthouse on a rocky islet, the keeper's cottage and a small dock at its foot.",
+          "tripo": "https://studio.tripo3d.ai/3d-model/e7d7f9e7-02b5-4516-8d3b-2408a87e535e",
+          "size": [
+            0.739,
+            0.981,
+            0.711
+          ],
+          "full": {
+            "file": "packs/little-worlds/models/keepers-lighthouse.glb",
+            "triangles": 49988,
+            "bytes": 2910796
+          },
+          "lite": {
+            "file": "packs/little-worlds/models/keepers-lighthouse.lite.glb",
+            "triangles": 11990,
+            "bytes": 940472
+          },
+          "preview": "packs/little-worlds/previews/keepers-lighthouse.webp"
+        },
+        {
+          "slug": "windmill-bakery",
+          "title": "Windmill Bakery",
+          "kind": "building",
+          "line": "A stone windmill with a bakery at its foot, bread in the window and flour sacks on the cart.",
+          "tripo": "https://studio.tripo3d.ai/3d-model/39e77286-d96c-4f71-a543-a8ff84f7a524",
+          "size": [
+            0.751,
+            0.98,
+            0.758
+          ],
+          "full": {
+            "file": "packs/little-worlds/models/windmill-bakery.glb",
+            "triangles": 50000,
+            "bytes": 3148968
+          },
+          "lite": {
+            "file": "packs/little-worlds/models/windmill-bakery.lite.glb",
+            "triangles": 11966,
+            "bytes": 993724
+          },
+          "preview": "packs/little-worlds/previews/windmill-bakery.webp"
+        },
+        {
+          "slug": "hill-of-mailboxes",
+          "title": "The Hill of Mailboxes",
+          "kind": "country",
+          "line": "There are more mailboxes than houses, and every one of them is full.",
+          "tripo": "https://studio.tripo3d.ai/3d-model/2a7fa772-9cd8-433e-a366-57bb0e8d013a",
+          "size": [
+            0.977,
+            0.73,
+            0.971
+          ],
+          "full": {
+            "file": "packs/little-worlds/models/hill-of-mailboxes.glb",
+            "triangles": 49912,
+            "bytes": 3788376
+          },
+          "lite": {
+            "file": "packs/little-worlds/models/hill-of-mailboxes.lite.glb",
+            "triangles": 19750,
+            "bytes": 1451792
+          },
+          "preview": "packs/little-worlds/previews/hill-of-mailboxes.webp"
+        },
+        {
+          "slug": "bridge-nobody-crosses-first",
+          "title": "The Bridge Nobody Crosses First",
+          "kind": "country",
+          "line": "The bridge is finished. Each side is waiting for the other to cross first.",
+          "tripo": "https://studio.tripo3d.ai/3d-model/9fd107af-1401-4d06-8ee7-79b370c01648",
+          "size": [
+            0.98,
+            0.407,
+            0.415
+          ],
+          "full": {
+            "file": "packs/little-worlds/models/bridge-nobody-crosses-first.glb",
+            "triangles": 49994,
+            "bytes": 3501656
+          },
+          "lite": {
+            "file": "packs/little-worlds/models/bridge-nobody-crosses-first.lite.glb",
+            "triangles": 11992,
+            "bytes": 1136372
+          },
+          "preview": "packs/little-worlds/previews/bridge-nobody-crosses-first.webp"
+        },
+        {
+          "slug": "orchard-of-books",
+          "title": "The Orchard of Books",
+          "kind": "country",
+          "line": "Books here are planted. The library bears fruit in autumn.",
+          "tripo": "https://studio.tripo3d.ai/3d-model/656a3a12-b23b-4713-96ff-7dce501f42ef",
+          "size": [
+            0.98,
+            0.795,
+            0.958
+          ],
+          "full": {
+            "file": "packs/little-worlds/models/orchard-of-books.glb",
+            "triangles": 49980,
+            "bytes": 3924308
+          },
+          "lite": {
+            "file": "packs/little-worlds/models/orchard-of-books.lite.glb",
+            "triangles": 20634,
+            "bytes": 1534456
+          },
+          "preview": "packs/little-worlds/previews/orchard-of-books.webp"
+        },
+        {
+          "slug": "street-of-noon-lanterns",
+          "title": "The Street of Noon Lanterns",
+          "kind": "country",
+          "line": "The lanterns are lit at noon and put out at night.",
+          "tripo": "https://studio.tripo3d.ai/3d-model/e2fc9617-1aa0-4b07-80e9-cb8a5e6141c0",
+          "size": [
+            0.972,
+            0.87,
+            0.98
+          ],
+          "full": {
+            "file": "packs/little-worlds/models/street-of-noon-lanterns.glb",
+            "triangles": 49988,
+            "bytes": 3819228
+          },
+          "lite": {
+            "file": "packs/little-worlds/models/street-of-noon-lanterns.lite.glb",
+            "triangles": 15762,
+            "bytes": 1289392
+          },
+          "preview": "packs/little-worlds/previews/street-of-noon-lanterns.webp"
+        },
+        {
+          "slug": "square-of-small-clouds",
+          "title": "The Square of Small Clouds",
+          "kind": "country",
+          "line": "The clouds here live under the umbrellas.",
+          "tripo": "https://studio.tripo3d.ai/3d-model/43c3e84f-8d53-4189-bc5a-1c990257d46e",
+          "size": [
+            0.98,
+            0.886,
+            0.951
+          ],
+          "full": {
+            "file": "packs/little-worlds/models/square-of-small-clouds.glb",
+            "triangles": 50000,
+            "bytes": 3040300
+          },
+          "lite": {
+            "file": "packs/little-worlds/models/square-of-small-clouds.lite.glb",
+            "triangles": 11996,
+            "bytes": 1005408
+          },
+          "preview": "packs/little-worlds/previews/square-of-small-clouds.webp"
+        },
+        {
+          "slug": "village-of-rooftops",
+          "title": "The Village of Rooftops",
+          "kind": "country",
+          "line": "People here live on the roofs. The houses belong to the furniture.",
+          "tripo": "https://studio.tripo3d.ai/3d-model/39c788d9-517c-4e36-9def-aaac95f4434b",
+          "size": [
+            0.835,
+            0.98,
+            0.831
+          ],
+          "full": {
+            "file": "packs/little-worlds/models/village-of-rooftops.glb",
+            "triangles": 49994,
+            "bytes": 3244944
+          },
+          "lite": {
+            "file": "packs/little-worlds/models/village-of-rooftops.lite.glb",
+            "triangles": 11930,
+            "bytes": 1014488
+          },
+          "preview": "packs/little-worlds/previews/village-of-rooftops.webp"
+        },
+        {
+          "slug": "square-of-clocks",
+          "title": "The Square of Clocks",
+          "kind": "country",
+          "line": "Every house keeps its own clock, and none of them agrees with the tower.",
+          "tripo": "https://studio.tripo3d.ai/3d-model/a0b91413-c7bb-487b-bb41-a102c33d7508",
+          "size": [
+            0.792,
+            0.979,
+            0.745
+          ],
+          "full": {
+            "file": "packs/little-worlds/models/square-of-clocks.glb",
+            "triangles": 49938,
+            "bytes": 3741764
+          },
+          "lite": {
+            "file": "packs/little-worlds/models/square-of-clocks.lite.glb",
+            "triangles": 11944,
+            "bytes": 1178520
+          },
+          "preview": "packs/little-worlds/previews/square-of-clocks.webp"
+        },
+        {
+          "slug": "high-harbor",
+          "title": "The High Harbor",
+          "kind": "country",
+          "line": "The boats here never touch the water, and the anchor is what keeps them from rising.",
+          "tripo": "https://studio.tripo3d.ai/3d-model/5c60de8f-02b3-450f-85e2-1cfb2774a546",
+          "size": [
+            0.981,
+            0.903,
+            0.98
+          ],
+          "full": {
+            "file": "packs/little-worlds/models/high-harbor.glb",
+            "triangles": 49986,
+            "bytes": 3036744
+          },
+          "lite": {
+            "file": "packs/little-worlds/models/high-harbor.lite.glb",
+            "triangles": 11950,
+            "bytes": 952020
+          },
+          "preview": "packs/little-worlds/previews/high-harbor.webp"
+        },
+        {
+          "slug": "village-of-windows",
+          "title": "The Village of Windows",
+          "kind": "country",
+          "line": "The doors are there, and nobody uses them. Every house has its own ladder up to the window.",
+          "tripo": "https://studio.tripo3d.ai/3d-model/32378117-d4d6-4d79-a236-1325192fe546",
+          "size": [
+            0.98,
+            0.723,
+            0.934
+          ],
+          "full": {
+            "file": "packs/little-worlds/models/village-of-windows.glb",
+            "triangles": 49976,
+            "bytes": 3377068
+          },
+          "lite": {
+            "file": "packs/little-worlds/models/village-of-windows.lite.glb",
+            "triangles": 11956,
+            "bytes": 1028852
+          },
+          "preview": "packs/little-worlds/previews/village-of-windows.webp"
+        },
+        {
+          "slug": "little-galleon",
+          "title": "Little Galleon",
+          "kind": "vehicle",
+          "line": "A small pirate galleon with three masts, cream sails, a red flag and a lantern at the stern.",
+          "tripo": "https://studio.tripo3d.ai/3d-model/780cadfa-ef54-49f9-a32b-a3253f8d1e8e",
+          "size": [
+            0.98,
+            0.981,
+            0.423
+          ],
+          "full": {
+            "file": "packs/little-worlds/models/little-galleon.glb",
+            "triangles": 49992,
+            "bytes": 3286216
+          },
+          "lite": {
+            "file": "packs/little-worlds/models/little-galleon.lite.glb",
+            "triangles": 11978,
+            "bytes": 1066532
+          },
+          "preview": "packs/little-worlds/previews/little-galleon.webp"
+        },
+        {
+          "slug": "snow-fort",
+          "title": "Snow Fort",
+          "kind": "building",
+          "line": "A little castle of packed snow with a wooden gate, a flag, a pile of snowballs and a sled.",
+          "tripo": "https://studio.tripo3d.ai/3d-model/007f7dd0-40bd-4d53-ada9-a6bb1f3d3dd9",
+          "size": [
+            0.936,
+            0.98,
+            0.92
+          ],
+          "full": {
+            "file": "packs/little-worlds/models/snow-fort.glb",
+            "triangles": 49996,
+            "bytes": 2408292
+          },
+          "lite": {
+            "file": "packs/little-worlds/models/snow-fort.lite.glb",
+            "triangles": 12000,
+            "bytes": 721468
+          },
+          "preview": "packs/little-worlds/previews/snow-fort.webp"
+        },
+        {
+          "slug": "dwarven-forge",
+          "title": "Dwarven Forge",
+          "kind": "building",
+          "line": "A forge carved into the rock, the furnace glowing behind the arch, anvil and hammer at the door.",
+          "tripo": "https://studio.tripo3d.ai/3d-model/4c32a6f1-8276-40e6-9da1-194b0afc9e37",
+          "size": [
+            0.908,
+            0.98,
+            0.895
+          ],
+          "full": {
+            "file": "packs/little-worlds/models/dwarven-forge.glb",
+            "triangles": 50000,
+            "bytes": 2347604
+          },
+          "lite": {
+            "file": "packs/little-worlds/models/dwarven-forge.lite.glb",
+            "triangles": 11994,
+            "bytes": 690348
+          },
+          "preview": "packs/little-worlds/previews/dwarven-forge.webp"
+        },
+        {
+          "slug": "gingerbread-house",
+          "title": "Gingerbread House",
+          "kind": "building",
+          "line": "Icing trim, candy roof tiles under snow, gumdrop lights and a candy cane by the door.",
+          "tripo": "https://studio.tripo3d.ai/3d-model/0a06aaa9-2f06-42c6-a950-2f18ccca958a",
+          "size": [
+            0.783,
+            0.981,
+            0.801
+          ],
+          "full": {
+            "file": "packs/little-worlds/models/gingerbread-house.glb",
+            "triangles": 49996,
+            "bytes": 2551336
+          },
+          "lite": {
+            "file": "packs/little-worlds/models/gingerbread-house.lite.glb",
+            "triangles": 11998,
+            "bytes": 768764
+          },
+          "preview": "packs/little-worlds/previews/gingerbread-house.webp"
+        },
+        {
+          "slug": "cargo-balloon",
+          "title": "Cargo Balloon",
+          "kind": "vehicle",
+          "line": "A striped hot air balloon hauling crates, with a brass telescope in the basket.",
+          "tripo": "https://studio.tripo3d.ai/3d-model/fadd6960-7198-450f-b9dc-aa89f4daa670",
+          "size": [
+            0.55,
+            0.981,
+            0.552
+          ],
+          "full": {
+            "file": "packs/little-worlds/models/cargo-balloon.glb",
+            "triangles": 50000,
+            "bytes": 2634136
+          },
+          "lite": {
+            "file": "packs/little-worlds/models/cargo-balloon.lite.glb",
+            "triangles": 11996,
+            "bytes": 791720
+          },
+          "preview": "packs/little-worlds/previews/cargo-balloon.webp"
+        },
+        {
+          "slug": "crooked-alchemist",
+          "title": "The Crooked Alchemist",
+          "kind": "building",
+          "line": "A narrow leaning shop with a purple roof, potion shelves by the door and a cauldron bubbling outside.",
+          "tripo": "https://studio.tripo3d.ai/3d-model/67ec2d15-4e3d-4af7-8a4c-e4750ff7e162",
+          "size": [
+            0.559,
+            0.981,
+            0.606
+          ],
+          "full": {
+            "file": "packs/little-worlds/models/crooked-alchemist.glb",
+            "triangles": 49996,
+            "bytes": 3140440
+          },
+          "lite": {
+            "file": "packs/little-worlds/models/crooked-alchemist.lite.glb",
+            "triangles": 12000,
+            "bytes": 971440
+          },
+          "preview": "packs/little-worlds/previews/crooked-alchemist.webp"
+        },
+        {
+          "slug": "oak-treehouse",
+          "title": "Oak Treehouse",
+          "kind": "building",
+          "line": "A cabin in an old oak, rope ladder, rope bridge to the lookout and lanterns in the branches.",
+          "tripo": "https://studio.tripo3d.ai/3d-model/13066d3b-8d5e-4cdc-898c-8117988d4436",
+          "size": [
+            0.73,
+            0.976,
+            0.732
+          ],
+          "full": {
+            "file": "packs/little-worlds/models/oak-treehouse.glb",
+            "triangles": 49900,
+            "bytes": 4091620
+          },
+          "lite": {
+            "file": "packs/little-worlds/models/oak-treehouse.lite.glb",
+            "triangles": 27680,
+            "bytes": 1795064
+          },
+          "preview": "packs/little-worlds/previews/oak-treehouse.webp"
+        },
+        {
+          "slug": "floating-lighthouse-isle",
+          "title": "Floating Lighthouse Isle",
+          "kind": "building",
+          "line": "A white lighthouse with a red cap, two pines and a stream that runs off the edge of its floating rock.",
+          "tripo": "https://studio.tripo3d.ai/3d-model/29640962-449f-4ab5-8443-6c96eb5b7e2b",
+          "size": [
+            0.662,
+            0.981,
+            0.632
+          ],
+          "full": {
+            "file": "packs/little-worlds/models/floating-lighthouse-isle.glb",
+            "triangles": 49998,
+            "bytes": 2574672
+          },
+          "lite": {
+            "file": "packs/little-worlds/models/floating-lighthouse-isle.lite.glb",
+            "triangles": 12000,
+            "bytes": 833936
+          },
+          "preview": "packs/little-worlds/previews/floating-lighthouse-isle.webp"
+        },
+        {
+          "slug": "blue-roof-wizard-tower",
+          "title": "Blue-Roof Wizard Tower",
+          "kind": "building",
+          "line": "A pale stone tower with a tiled blue roof, three spires and lit windows, on a mossy base with steps.",
+          "tripo": "https://studio.tripo3d.ai/3d-model/63fd82fd-a5fc-4a68-8cf0-a857e0394564",
+          "size": [
+            0.445,
+            0.981,
+            0.42
+          ],
+          "full": {
+            "file": "packs/little-worlds/models/blue-roof-wizard-tower.glb",
+            "triangles": 49990,
+            "bytes": 3101180
+          },
+          "lite": {
+            "file": "packs/little-worlds/models/blue-roof-wizard-tower.lite.glb",
+            "triangles": 12000,
+            "bytes": 997892
+          },
+          "preview": "packs/little-worlds/previews/blue-roof-wizard-tower.webp"
+        },
+        {
+          "slug": "ladder-fire-truck",
+          "title": "Ladder Fire Truck",
+          "kind": "vehicle",
+          "line": "A red fire truck with a long steel ladder, blue lights and a hose reel at the back.",
+          "tripo": "https://studio.tripo3d.ai/3d-model/83b0cd38-8a52-43c7-b613-81bc0b248fad",
+          "size": [
+            0.98,
+            0.663,
+            0.453
+          ],
+          "full": {
+            "file": "packs/little-worlds/models/ladder-fire-truck.glb",
+            "triangles": 50000,
+            "bytes": 3232672
+          },
+          "lite": {
+            "file": "packs/little-worlds/models/ladder-fire-truck.lite.glb",
+            "triangles": 11990,
+            "bytes": 1058720
+          },
+          "preview": "packs/little-worlds/previews/ladder-fire-truck.webp"
+        },
+        {
+          "slug": "orange-cargo-shuttle",
+          "title": "Orange Cargo Shuttle",
+          "kind": "vehicle",
+          "line": "A stubby orange ship standing on four landing legs, two side engines and one big thruster.",
+          "tripo": "https://studio.tripo3d.ai/3d-model/ec0a3873-5017-49de-8fbc-c0836dfa5985",
+          "size": [
+            0.772,
+            0.916,
+            0.978
+          ],
+          "full": {
+            "file": "packs/little-worlds/models/orange-cargo-shuttle.glb",
+            "triangles": 50000,
+            "bytes": 2995920
+          },
+          "lite": {
+            "file": "packs/little-worlds/models/orange-cargo-shuttle.lite.glb",
+            "triangles": 12000,
+            "bytes": 927808
+          },
+          "preview": "packs/little-worlds/previews/orange-cargo-shuttle.webp"
+        },
+        {
+          "slug": "isometric-knight",
+          "title": "Isometric Knight",
+          "kind": "character",
+          "line": "Full plate, a round shield, a short sword and a blue tabard with orange trim.",
+          "tripo": "https://studio.tripo3d.ai/3d-model/c62cb5db-d763-4c00-85dd-f52f64815dec",
+          "size": [
+            0.759,
+            0.981,
+            0.784
+          ],
+          "full": {
+            "file": "packs/little-worlds/models/isometric-knight.glb",
+            "triangles": 50000,
+            "bytes": 2592344
+          },
+          "lite": {
+            "file": "packs/little-worlds/models/isometric-knight.lite.glb",
+            "triangles": 12000,
+            "bytes": 792476
+          },
+          "preview": "packs/little-worlds/previews/isometric-knight.webp"
+        },
+        {
+          "slug": "little-green-dragon",
+          "title": "Little Green Dragon",
+          "kind": "character",
+          "line": "A small green dragon with orange horns, short wings and the look of someone who was just told no.",
+          "tripo": "https://studio.tripo3d.ai/3d-model/1da24db5-7fb5-40ce-8a7e-c4b85f33fafd",
+          "size": [
+            0.872,
+            0.981,
+            0.717
+          ],
+          "full": {
+            "file": "packs/little-worlds/models/little-green-dragon.glb",
+            "triangles": 49998,
+            "bytes": 2071056
+          },
+          "lite": {
+            "file": "packs/little-worlds/models/little-green-dragon.lite.glb",
+            "triangles": 11998,
+            "bytes": 582148
+          },
+          "preview": "packs/little-worlds/previews/little-green-dragon.webp"
+        },
+        {
+          "slug": "teapot-tortoise",
+          "title": "Teapot Tortoise",
+          "kind": "character",
+          "line": "A tortoise carrying a blue and white porcelain teapot for a shell. The tea is still hot.",
+          "tripo": "https://studio.tripo3d.ai/3d-model/1f8afdf0-8574-4270-bfbb-18a9ddc284d8",
+          "size": [
+            0.875,
+            1,
+            0.829
+          ],
+          "full": {
+            "file": "packs/little-worlds/models/teapot-tortoise.glb",
+            "triangles": 49996,
+            "bytes": 2938884
+          },
+          "lite": {
+            "file": "packs/little-worlds/models/teapot-tortoise.lite.glb",
+            "triangles": 11998,
+            "bytes": 927092
+          },
+          "preview": "packs/little-worlds/previews/teapot-tortoise.webp"
+        },
+        {
+          "slug": "lantern-beetle",
+          "title": "Lantern Beetle",
+          "kind": "character",
+          "line": "A brass beetle with a lit lantern on its back, standing over a mossy stone.",
+          "tripo": "https://studio.tripo3d.ai/3d-model/be5ecc93-e03c-4d41-89d1-32522402c861",
+          "size": [
+            0.829,
+            0.999,
+            0.867
+          ],
+          "full": {
+            "file": "packs/little-worlds/models/lantern-beetle.glb",
+            "triangles": 49992,
+            "bytes": 2842404
+          },
+          "lite": {
+            "file": "packs/little-worlds/models/lantern-beetle.lite.glb",
+            "triangles": 11992,
+            "bytes": 857092
+          },
+          "preview": "packs/little-worlds/previews/lantern-beetle.webp"
+        },
+        {
+          "slug": "gramophone-frog",
+          "title": "Gramophone Frog",
+          "kind": "character",
+          "line": "A frog with jointed wooden arms and a leather harness, sitting on stones and playing a small brass horn.",
+          "tripo": "https://studio.tripo3d.ai/3d-model/5713e653-ac66-4c86-ab8b-60d576d9b9d9",
+          "size": [
+            0.848,
+            0.886,
+            0.999
+          ],
+          "full": {
+            "file": "packs/little-worlds/models/gramophone-frog.glb",
+            "triangles": 49990,
+            "bytes": 2545560
+          },
+          "lite": {
+            "file": "packs/little-worlds/models/gramophone-frog.lite.glb",
+            "triangles": 11994,
+            "bytes": 758872
+          },
+          "preview": "packs/little-worlds/previews/gramophone-frog.webp"
+        },
+        {
+          "slug": "cherry-blossom-bonsai",
+          "title": "Cherry Blossom Bonsai",
+          "kind": "nature",
+          "line": "A bonsai in full pink bloom, its bent trunk set in a ring of stones.",
+          "tripo": "https://studio.tripo3d.ai/3d-model/c7f93a3d-a93f-4241-bcc1-81f8d586f7b7",
+          "size": [
+            0.98,
+            0.901,
+            0.619
+          ],
+          "full": {
+            "file": "packs/little-worlds/models/cherry-blossom-bonsai.glb",
+            "triangles": 49998,
+            "bytes": 4029488
+          },
+          "lite": {
+            "file": "packs/little-worlds/models/cherry-blossom-bonsai.lite.glb",
+            "triangles": 22046,
+            "bytes": 1630356
+          },
+          "preview": "packs/little-worlds/previews/cherry-blossom-bonsai.webp"
+        }
+      ]
+    }
+  ]
+}

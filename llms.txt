@@ -1,0 +1,20 @@
+# Sint 3D
+
+> Free 3D models as light GLB files (glTF 2.0, no extension needed), CC BY 4.0. Commercial use is fine with one credit line. The first pack, Little Worlds, has 34 pieces: nine floating countries, buildings, vehicles, creatures and a bonsai. The models are AI-made (Sint Isometric for the pictures, Tripo for the 3D).
+
+## Pick a piece
+
+- [catalog.json](catalog.json): every piece with `slug`, `title`, `kind` (country, building, vehicle, character, nature), `line` (what it shows), `size` (x, y, z in units, y is up), `full` and `lite` (file, triangles, bytes) and `preview`.
+- Direct file: `https://raw.githubusercontent.com/inhabitants/sint-3d/main/packs/little-worlds/models/<slug>.glb`, or `<slug>.lite.glb`.
+
+## Facts that save a mistake
+
+- `full` is about 50k triangles with 2048 px textures. `lite` is 12k to 28k triangles with 1024 px textures: use it for backgrounds and mobile.
+- One mesh, one material. The origin is on the ground at the center. The longest side is about 1 unit, so set the scale yourself.
+- `preview` is shot from +Z, turned 30 degrees toward +X and 30 degrees above, so it tells you where the front is. The backs are plain.
+- No rig, no animation, no collision mesh.
+- Files in `site/models` are for the web page only: they need the meshopt decoder. Do not hand them to a game engine.
+
+## Credit line
+
+"Little Worlds" 3D models by Sint.fyi, CC BY 4.0, https://github.com/inhabitants/sint-3d
