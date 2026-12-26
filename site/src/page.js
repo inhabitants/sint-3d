@@ -91,7 +91,7 @@ function open(slug) {
   $("seeLite").checked = $("wires").checked = false;
   if (!$("dialog").open) $("dialog").showModal();
   world?.pause(true);
-  history.replaceState(null, "", "#" + slug);
+  history.replaceState(null, "", here() + "#" + slug);
   turn?.wireframe(false);
   load(false);
 }
@@ -99,7 +99,9 @@ $("seeLite").addEventListener("change", () => load(true));
 $("wires").addEventListener("change", (e) => turn?.wireframe(e.target.checked));
 $("close").addEventListener("click", () => $("dialog").close());
 $("dialog").addEventListener("click", (e) => { if (e.target === $("dialog")) $("dialog").close(); });
-$("dialog").addEventListener("close", () => { current = null; turn?.close(); world?.pause(false); history.replaceState(null, "", location.pathname + location.search); });
+$("dialog").addEventListener("close", () => { current = null; turn?.close(); world?.pause(false); history.replaceState(null, "", here()); });
+// The full address, because index.html may set a <base> on another domain.
+function here() { return location.href.split("#")[0]; }
 const fromAddress = () => { if (location.hash) open(location.hash.slice(1)); };
 addEventListener("hashchange", fromAddress);
 fromAddress();
