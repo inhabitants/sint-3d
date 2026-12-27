@@ -1,10 +1,12 @@
 # Renders every model of a pack from a few angles, in one Blender run.
-#   blender -b --factory-startup -P tools/render.py -- <models-dir> <out-dir> <px> <angles, e.g. 45,225> [suffix] [slug ...]
+#   blender -b --factory-startup -P tools/render.py -- <models-dir> <out-dir> <px> <angles, e.g. 45,225 or 60,240@18 for 18 degrees above> [suffix] [slug ...]
 import bpy, sys, os, math, glob, time
 from mathutils import Vector
 
 a = sys.argv[sys.argv.index("--") + 1:]
-src, out, px, angles = os.path.abspath(a[0]), os.path.abspath(a[1]), int(a[2]), [float(x) for x in a[3].split(",")]
+src, out, px = os.path.abspath(a[0]), os.path.abspath(a[1]), int(a[2])
+turns, _, up = a[3].partition("@")
+angles, above = [float(x) for x in turns.split(",")], float(up or 30)
 suffix = a[4] if len(a) > 4 else ""
 suffix = "" if suffix == "full" else suffix
 only = set(a[5:])
@@ -35,7 +37,7 @@ for path in sorted(glob.glob(os.path.join(src, "*.glb"))):
     new = [o for o in sc.objects if o not in keep]
     pts = [o.matrix_world @ v.co for o in new if o.type == "MESH" for v in o.data.vertices]
     for ang in angles:
-        r, e = math.radians(ang), math.radians(30)
+        r, e = math.radians(ang), math.radians(above)
         d = Vector((math.sin(r) * math.cos(e), -math.cos(r) * math.cos(e), math.sin(e)))
         q = (-d).to_track_quat("-Z", "Y"); co.rotation_euler = q.to_euler()
         inv = q.inverted(); seen = [inv @ p for p in pts]

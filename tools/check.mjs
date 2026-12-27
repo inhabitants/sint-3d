@@ -7,6 +7,7 @@ const bad = [];
 const need = (ok, msg) => { if (!ok) bad.push(msg); };
 let files = 0;
 
+need(new Set(packs.flatMap((p) => p.items.map((i) => i.slug))).size === packs.reduce((n, p) => n + p.items.length, 0), "two pieces share a slug: the page opens a piece by its slug");
 for (const pack of packs) {
   const listed = JSON.parse(readFileSync(`packs/${pack.slug}/pack.json`, "utf8")).items;
   need(listed.length === pack.items.length, `${pack.slug}: pack.json has ${listed.length} pieces, the catalog has ${pack.items.length}`);
@@ -14,7 +15,8 @@ for (const pack of packs) {
   for (const i of pack.items) {
     need(i.line, `${i.slug}: no description`);
     need(existsSync(i.preview), `${i.slug}: no preview`);
-    need(existsSync(`site/models/${i.slug}.glb`), `${i.slug}: no web copy`);
+    // The floating countries at the top of the page load their own small copies.
+    if (i.kind === "country") need(existsSync(`site/models/${i.slug}.glb`), `${i.slug}: no web copy`);
     for (const [level, max] of [["full", 60_000], ["lite", 30_000]]) {
       const buf = readFileSync(i[level].file);
       const g = JSON.parse(buf.subarray(20, 20 + buf.readUInt32LE(12)).toString("utf8"));

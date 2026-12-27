@@ -1,6 +1,6 @@
 // The three.js half of the project page: the floating countries in the hero and the piece viewer.
 import {
-  AmbientLight, Box3, Color, DirectionalLight, Group, HemisphereLight, PerspectiveCamera,
+  AmbientLight, Box3, Color, DirectionalLight, Group, HemisphereLight, MathUtils, PerspectiveCamera,
   PMREMGenerator, Raycaster, Scene, SRGBColorSpace, Vector2, Vector3, WebGLRenderer,
 } from "three";
 import { OrbitControls } from "three/examples/jsm/controls/OrbitControls.js";
@@ -176,7 +176,7 @@ export function viewer(canvas, { mode }) {
   };
   const paint = () => model?.traverse((o) => { if (o.isMesh) o.material.wireframe = wires; });
   return {
-    async show(url, { keepView = false } = {}) {
+    async show(url, { keepView = false, view = { turn: 30, up: 30 } } = {}) {
       const mine = ++token;
       const { scene: raw } = await loader.loadAsync(url);
       if (mine !== token) return false;
@@ -185,7 +185,7 @@ export function viewer(canvas, { mode }) {
       paint();
       scene.add(model);
       if (!keepView) {
-        camera.position.set(1.95, 1.95, 3.4);
+        camera.position.setFromSphericalCoords(4.38, MathUtils.degToRad(90 - view.up), MathUtils.degToRad(view.turn));
         controls.target.set(0, 0, 0);
         controls.autoRotate = !still;
       }

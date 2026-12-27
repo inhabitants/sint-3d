@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Sint 3D: free little worlds for games and the web</title>
-<meta name="description" content="Free 3D models as light GLB files: floating countries, tiny buildings, vehicles and creatures. Commercial use is fine, credit is one line.">
+<title>Sint 3D: free 3D models for games and the web</title>
+<meta name="description" content="Free 3D models as light GLB files: floating countries, tiny buildings, creatures, weapons and field gear. Commercial use is fine, credit is one line.">
 <meta name="theme-color" content="#8CC4EA">
-<meta property="og:title" content="Sint 3D: free little worlds">
+<meta property="og:title" content="Sint 3D: free 3D models">
 <meta property="og:description" content="Free 3D models as light GLB files. Commercial use is fine, credit is one line.">
 <meta property="og:image" content="https://inhabitants.github.io/sint-3d/site/img/banner.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -55,15 +55,25 @@
   .pitch p{margin:22px 0 26px;font-size:clamp(1.05rem,1.5vw,1.3rem);line-height:1.45;max-width:30ch}
   .go{display:inline-block;background:var(--sun);color:var(--on-sun);font-weight:600;text-decoration:none;padding:13px 22px 12px;border-radius:14px}
   .go:hover{filter:brightness(1.06)}
+  .go.second{background:var(--cloud);color:var(--on-cloud)}
+  .gos{display:flex;flex-wrap:wrap;gap:10px}
   .hero .name{position:absolute;right:var(--side);bottom:28px;pointer-events:none;max-width:34ch;background:var(--cloud);color:var(--on-cloud);border-radius:14px;padding:10px 16px 9px;line-height:1.4}
   .hero .name b{display:block;font:800 1.5rem/1.1 var(--title)}
   .switch{position:absolute;z-index:2;top:max(16px,env(safe-area-inset-top));right:var(--side);background:var(--cloud);color:var(--on-cloud);border:0;border-radius:14px;padding:10px 16px 9px;font-weight:600}
 
   .group{padding:clamp(48px,9vh,110px) var(--side) 0}
   h2{font-size:clamp(1.9rem,4vw,3rem);line-height:1;letter-spacing:-.02em}
-  .group>p{margin-top:12px;max-width:52ch;color:var(--soft)}
+  .group>p,.pack>p{margin-top:12px;max-width:52ch;color:var(--soft)}
+  .pack{margin-top:clamp(72px,14vh,170px);scroll-margin-top:40px}
+  .pack>h2,.pack>p{margin-left:var(--side);margin-right:var(--side)}
+  .pack>h2{font-size:clamp(3rem,7.5vw,5.6rem);line-height:.9;letter-spacing:-.03em}
+  .pack .group{padding-top:clamp(36px,6vh,64px)}
+  h3{margin:0;font-size:clamp(1.5rem,2.6vw,2.1rem);line-height:1.05;letter-spacing:-.01em}
   .shelf{list-style:none;display:grid;gap:8px 20px;margin-top:20px;grid-template-columns:repeat(auto-fill,minmax(min(46%,190px),1fr))}
   .shelf.wide{grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:28px 32px}
+  .shelf.long{grid-template-columns:repeat(auto-fill,minmax(min(44%,250px),1fr));gap:20px 28px}
+  .long .piece img{aspect-ratio:var(--low);object-fit:cover;object-position:bottom}
+  [data-mode=night] .pack img{filter:brightness(1.55)}
   .piece{display:block;width:100%;padding:0 0 10px;background:none;border:0;text-align:left}
   .piece img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:contain;transition:transform .25s}
   .piece:hover img{transform:translateY(-6px)}
@@ -111,12 +121,21 @@
   <div class="pitch">
     <h1>Little Worlds</h1>
     <p id="lead">Free 3D models for your game, site or film. Commercial use is fine. Credit is one line.</p>
-    <a class="go" href="https://github.com/inhabitants/sint-3d/archive/refs/heads/main.zip">Download everything</a>
+    <div class="gos">
+      <a class="go" href="https://github.com/inhabitants/sint-3d/archive/refs/heads/main.zip">Download everything</a>
+      <a class="go second" id="toArsenal" href="#arsenal">See the Arsenal</a>
+    </div>
   </div>
   <p class="name" id="name" aria-live="polite">Drag to turn. Pick a country to open it.</p>
 </header>
 
-<main id="shelves"></main>
+<main>
+  <div id="shelves"></div>
+  <section class="pack" id="arsenal" aria-labelledby="arsenalName">
+    <h2 id="arsenalName">Arsenal</h2>
+    <p>Realistic weapons and field gear. Every barrel points the same way, so what turns one turns them all.</p>
+  </section>
+</main>
 
 <section class="use" aria-label="How to use the models">
   <div>
@@ -130,7 +149,7 @@
   </div>
   <div>
     <h2>Made with AI</h2>
-    <p>The images came from our own style model, <a href="https://civitai.com/models/3054567">Sint Isometric</a>. <a href="https://studio.tripo3d.ai/profile/borderless">Tripo</a> turned them into 3D. We picked the pieces, brought them down from about five million triangles and looked at every one.</p>
+    <p>The Little Worlds pictures came from our own style model, <a href="https://huggingface.co/Sapiensinteticos/Krea-2-Sint-Isometric-LoRA">Sint Isometric</a>. The Arsenal started as text and as side views drawn with Krea 2. <a href="https://studio.tripo3d.ai/profile/borderless">Tripo</a> turned all of it into 3D. We picked the pieces, brought them down from as many as five million triangles and looked at every one.</p>
   </div>
 </section>
 

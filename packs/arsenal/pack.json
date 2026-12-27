@@ -1,0 +1,485 @@
+{
+  "name": "Arsenal",
+  "slug": "arsenal",
+  "credit": {
+    "name": "Sint.fyi",
+    "url": "https://github.com/inhabitants/sint-3d"
+  },
+  "view": {
+    "turn": 60,
+    "up": 18
+  },
+  "items": [
+    {
+      "slug": "compact-pistol",
+      "title": "Compact Pistol",
+      "kind": "handgun",
+      "line": "A matte black pistol with a textured grip and a short rail under the barrel.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/011ed2bd-843d-464f-9e3c-1205473b2a6c"
+    },
+    {
+      "slug": "service-pistol",
+      "title": "Service Pistol",
+      "kind": "handgun",
+      "line": "Blued steel, carved wood grips and an exposed hammer. The sidearm of an old officer.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/31aeda4a-2e3d-4b48-93f0-7d1eb0d2ac50"
+    },
+    {
+      "slug": "suppressed-pistol",
+      "title": "Suppressed Pistol",
+      "kind": "handgun",
+      "line": "A black pistol with a fat suppressor and a tactical light under the barrel.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/f94e207b-88b5-443b-8376-63da269b758c"
+    },
+    {
+      "slug": "hand-cannon",
+      "title": "Hand Cannon",
+      "kind": "handgun",
+      "line": "An oversized brushed steel pistol with black rubber grips.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/28ba2cbc-89ac-42d8-93ae-14550e9d298b",
+      "turn": 180
+    },
+    {
+      "slug": "steel-revolver",
+      "title": "Steel Revolver",
+      "kind": "handgun",
+      "line": "A polished long-barrel revolver with a black rubber grip and a brass trigger.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/377fc674-c1c5-4d8a-b5ba-1739007276c6"
+    },
+    {
+      "slug": "snub-revolver",
+      "title": "Snub Revolver",
+      "kind": "handgun",
+      "line": "A short black revolver with a rounded grip, small enough for a coat pocket.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/e1f7d80e-956f-4df8-aad8-5cab896a47a7",
+      "turn": 180
+    },
+    {
+      "slug": "western-revolver",
+      "title": "Western Revolver",
+      "kind": "handgun",
+      "line": "A long black six-shooter with a red-brown wooden grip.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/3290b1a7-49d7-48da-8d58-e2d6e5b9a2b6",
+      "turn": 180
+    },
+    {
+      "slug": "flintlock-pistol",
+      "title": "Flintlock Pistol",
+      "kind": "handgun",
+      "line": "Red-brown wood, brass fittings and a flared steel muzzle. Made for a pirate belt.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/0c05df66-8362-49af-827e-fda2c2befb07",
+      "turn": 180
+    },
+    {
+      "slug": "flare-gun",
+      "title": "Flare Gun",
+      "kind": "handgun",
+      "line": "A bright orange grip under a dark break-open barrel.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/5ee47db7-7a87-41ca-98e3-5395b27fc434",
+      "turn": 180
+    },
+    {
+      "slug": "machine-pistol",
+      "title": "Machine Pistol",
+      "kind": "submachine",
+      "line": "A small automatic with a long magazine in the grip and an angled foregrip.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/3541d846-bf27-44e5-87f3-dc10efc34ca9",
+      "turn": 180
+    },
+    {
+      "slug": "compact-submachine-gun",
+      "title": "Compact Submachine Gun",
+      "kind": "submachine",
+      "line": "Worn black metal, a straight magazine and a fixed skeleton stock.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/3cb3d203-fb1b-4751-ada2-e415ac6dbf8c",
+      "turn": 180
+    },
+    {
+      "slug": "wire-stock-submachine-gun",
+      "title": "Wire-Stock Submachine Gun",
+      "kind": "submachine",
+      "line": "A boxy stamped-steel body with the magazine in the grip and a wire stock.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/0773b7d9-f15c-44cf-8f78-a0a4925b9de6",
+      "turn": 180
+    },
+    {
+      "slug": "drum-submachine-gun",
+      "title": "Drum Submachine Gun",
+      "kind": "submachine",
+      "line": "A round drum magazine, a finned barrel and walnut furniture. Straight out of a gangster film.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/ed78e8bc-e2d8-40aa-b8e7-bda463c165d4",
+      "turn": 180
+    },
+    {
+      "slug": "tube-submachine-gun",
+      "title": "Tube Submachine Gun",
+      "kind": "submachine",
+      "line": "A worn steel tube with a long straight magazine and a folding metal stock.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/29401dc6-4666-47d7-ba37-3f9ef8b7b3f6",
+      "turn": 180
+    },
+    {
+      "slug": "folding-stock-carbine",
+      "title": "Folding-Stock Carbine",
+      "kind": "submachine",
+      "line": "A short black carbine with a curved magazine and a folding stock.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/9c72d000-a191-48e8-b1d4-38dab35b9dc5",
+      "turn": 180
+    },
+    {
+      "slug": "top-loading-bullpup",
+      "title": "Top-Loading Bullpup",
+      "kind": "submachine",
+      "line": "A dark polymer body with a long flat magazine lying on top.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/abdc76e4-645f-4600-864e-b77ef9b6663f",
+      "turn": 180
+    },
+    {
+      "slug": "classic-assault-rifle",
+      "title": "Classic Assault Rifle",
+      "kind": "rifle",
+      "line": "Red-brown wood, worn black steel and a curved magazine.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/39df3978-b982-49ac-b391-37b7948bca6c"
+    },
+    {
+      "slug": "tactical-carbine",
+      "title": "Tactical Carbine",
+      "kind": "rifle",
+      "line": "Black metal with tan stock, grip and handguard, and a holographic sight on the rail.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/7f514bcd-a34c-495a-a87b-7568c13aa09d",
+      "turn": 180
+    },
+    {
+      "slug": "marksman-rifle",
+      "title": "Marksman Rifle",
+      "kind": "rifle",
+      "line": "An olive rifle with a scope, a curved magazine and a folding front leg.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/653d3937-861b-4450-9431-f03d4b8296ab",
+      "turn": 180
+    },
+    {
+      "slug": "bipod-rifle",
+      "title": "Bipod Rifle",
+      "kind": "rifle",
+      "line": "A tan rifle with a large scope, resting on its bipod.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/bb14b873-d373-4e39-825d-d763661ce22d"
+    },
+    {
+      "slug": "bolt-action-sniper",
+      "title": "Bolt-Action Sniper",
+      "kind": "rifle",
+      "line": "A dark bolt-action rifle with a skeleton stock, a big scope and a bipod.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/be85bb21-fc8c-474a-a8f1-35a8eacf684b"
+    },
+    {
+      "slug": "hunting-rifle",
+      "title": "Hunting Rifle",
+      "kind": "rifle",
+      "line": "A walnut stock, a blued barrel and a scope for a long quiet wait.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/75718851-244d-42c5-ab9e-5f08dcfebef5",
+      "turn": 180
+    },
+    {
+      "slug": "lever-action-rifle",
+      "title": "Lever-Action Rifle",
+      "kind": "rifle",
+      "line": "A brass receiver, a walnut stock and a big looping lever.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/4533d713-fb7e-42e4-b6b5-b1dd18f41cd3",
+      "turn": 180
+    },
+    {
+      "slug": "battle-rifle",
+      "title": "Battle Rifle",
+      "kind": "rifle",
+      "line": "A long walnut rifle with a straight magazine and iron sights.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/f706b2c3-fb80-4831-818d-b78c920904af",
+      "turn": 180
+    },
+    {
+      "slug": "bullpup-rifle",
+      "title": "Bullpup Rifle",
+      "kind": "rifle",
+      "line": "A green-gray polymer rifle with the magazine behind the grip and a carry handle on top.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/8027e246-5462-4de8-9d0e-70fb0a1386fb",
+      "turn": 180
+    },
+    {
+      "slug": "compact-rifle",
+      "title": "Compact Rifle",
+      "kind": "rifle",
+      "line": "A short black rifle with a curved magazine, a vertical foregrip and a folding stock.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/dac82fcf-992d-49cc-b8ba-91bd371eb2c9",
+      "turn": 180
+    },
+    {
+      "slug": "flintlock-musket",
+      "title": "Flintlock Musket",
+      "kind": "rifle",
+      "line": "A long wooden musket with brass bands and a flintlock.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/21d889fa-faae-4a21-99b7-f5adbb0e4728",
+      "turn": 180
+    },
+    {
+      "slug": "pump-shotgun",
+      "title": "Pump Shotgun",
+      "kind": "shotgun",
+      "line": "A black pump shotgun with a ribbed forend and a synthetic stock.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/fbe648ca-d929-4ebe-b146-2cafc987e57f",
+      "turn": 180
+    },
+    {
+      "slug": "double-barrel-shotgun",
+      "title": "Double-Barrel Shotgun",
+      "kind": "shotgun",
+      "line": "Two barrels side by side, a silver receiver and a red-brown walnut stock.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/dd654f42-66da-4c81-9afc-c47e8951a9b6",
+      "turn": 180
+    },
+    {
+      "slug": "sawed-off-shotgun",
+      "title": "Sawed-Off Shotgun",
+      "kind": "shotgun",
+      "line": "A short pump shotgun with a curved wooden grip where the stock used to be.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/3201d84c-fe7c-4a1b-b343-5ff8fcc4d5ee",
+      "turn": 180
+    },
+    {
+      "slug": "bullpup-shotgun",
+      "title": "Bullpup Shotgun",
+      "kind": "shotgun",
+      "line": "A black polymer shotgun with the magazine behind the grip.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/a93fb5f8-a72d-440c-bc1a-171cc9a86ea3",
+      "turn": 180
+    },
+    {
+      "slug": "drum-shotgun",
+      "title": "Drum Shotgun",
+      "kind": "shotgun",
+      "line": "A black shotgun with a pistol grip and a round drum magazine underneath.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/ae457d61-c9a3-4800-9fb7-c2aecb043c1a",
+      "turn": 180
+    },
+    {
+      "slug": "semi-auto-shotgun",
+      "title": "Semi-Auto Shotgun",
+      "kind": "shotgun",
+      "line": "A black shotgun with a full stock, a pistol grip and a tube magazine.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/d40d3e62-eb97-4154-a980-e247bf37c0ab",
+      "turn": 180
+    },
+    {
+      "slug": "box-fed-machine-gun",
+      "title": "Box-Fed Machine Gun",
+      "kind": "heavy",
+      "line": "A black machine gun on a bipod, fed by a brass belt from an olive ammo box.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/377bffa8-73cc-41b7-8d3f-e899a431df77",
+      "turn": 180
+    },
+    {
+      "slug": "top-fed-machine-gun",
+      "title": "Top-Fed Machine Gun",
+      "kind": "heavy",
+      "line": "Wood and dark steel, a bipod and a magazine standing on top.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/381eeea9-2c34-4bb3-8380-b2bdeeaf4140",
+      "turn": 180
+    },
+    {
+      "slug": "rotary-gun",
+      "title": "Rotary Gun",
+      "kind": "heavy",
+      "line": "Four long barrels in a drum, with two handles on top.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/417cd1db-3cce-4c39-a175-2f4c5179ec77",
+      "turn": 180
+    },
+    {
+      "slug": "bazooka",
+      "title": "Bazooka",
+      "kind": "heavy",
+      "line": "An olive tube with a flared muzzle, wooden furniture and a canvas sling.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/a7bf2b62-d86f-47f5-954f-2681a2d31a0e"
+    },
+    {
+      "slug": "rocket-launcher",
+      "title": "Rocket Launcher",
+      "kind": "heavy",
+      "line": "Dark gray metal and wood, with the rocket already loaded.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/7d4e7e63-4c34-4ecf-9e41-d4a9ff915ea8"
+    },
+    {
+      "slug": "grenade-launcher",
+      "title": "Grenade Launcher",
+      "kind": "heavy",
+      "line": "A big revolving cylinder with a folding stock and a front grip.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/6b177690-545a-4063-9d77-9901b4db159e",
+      "turn": 180
+    },
+    {
+      "slug": "field-mortar",
+      "title": "Field Mortar",
+      "kind": "heavy",
+      "line": "A worn olive mortar on a bipod and a round base plate.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/a3a23867-5719-4f6a-ab05-909d4e6047bd",
+      "turn": 90
+    },
+    {
+      "slug": "frag-grenade",
+      "title": "Frag Grenade",
+      "kind": "explosive",
+      "line": "The classic ribbed grenade in olive green, with its lever and ring.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/f03a99c6-fbe7-4080-af10-f7bbeb29e7ca",
+      "turn": 180
+    },
+    {
+      "slug": "smoke-grenade",
+      "title": "Smoke Grenade",
+      "kind": "explosive",
+      "line": "A pale green canister with vent holes around the top.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/ddb2b261-b0d4-47e8-bcc7-f137ee96ccb9",
+      "turn": 180
+    },
+    {
+      "slug": "flashbang",
+      "title": "Flashbang",
+      "kind": "explosive",
+      "line": "A black dimpled cylinder with a long lever.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/fac979f7-91ea-4ee8-8906-2aade4a34741",
+      "turn": 180
+    },
+    {
+      "slug": "stick-grenade",
+      "title": "Stick Grenade",
+      "kind": "explosive",
+      "line": "A heavy green head on a turned wooden handle.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/83efea20-0da9-4b48-ab75-30af85401e9c",
+      "turn": 180
+    },
+    {
+      "slug": "directional-mine",
+      "title": "Directional Mine",
+      "kind": "explosive",
+      "line": "An olive box with a coiled spring on top, standing on scissor legs.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/013a0070-7ef2-4201-8433-a9f25e5ee98a",
+      "turn": 180
+    },
+    {
+      "slug": "demolition-charge",
+      "title": "Demolition Charge",
+      "kind": "explosive",
+      "line": "A canvas-wrapped block with black straps and a small radio receiver on top.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/f0b8a8fb-d117-4e27-bfea-b6404f72ee4b",
+      "turn": 180
+    },
+    {
+      "slug": "combat-knife",
+      "title": "Combat Knife",
+      "kind": "blade",
+      "line": "A matte black clip-point blade with a ribbed rubber handle.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/67753615-7fb0-4dab-810c-000aa7d1ab46",
+      "turn": 180
+    },
+    {
+      "slug": "hand-axe",
+      "title": "Hand Axe",
+      "kind": "blade",
+      "line": "A dark steel head with a back spike and a handle wrapped in black cord.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/fffb166d-5424-42b8-b76f-7a9e54f74935",
+      "turn": 180
+    },
+    {
+      "slug": "ammo-crate",
+      "title": "Ammo Crate",
+      "kind": "gear",
+      "line": "An open olive wooden crate with rope handles and brass rounds inside.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/e4c28715-543a-4d85-bcde-888f8fa942e2",
+      "turn": 180,
+      "view": {
+        "turn": -30,
+        "up": 18
+      }
+    },
+    {
+      "slug": "field-medkit-case",
+      "title": "Field Medkit Case",
+      "kind": "gear",
+      "line": "A green field case with a white cross. The one everybody runs to when the health bar turns red.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/f26cbb9f-783a-48d8-b10c-e241d424385d",
+      "view": {
+        "turn": -30,
+        "up": 18
+      }
+    },
+    {
+      "slug": "tactical-helmet",
+      "title": "Tactical Helmet",
+      "kind": "gear",
+      "line": "A high-cut tan helmet with side rails and a front mount.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/a28ac0a6-bac8-425c-b0ce-eefb06d95714",
+      "view": {
+        "turn": -30,
+        "up": 18
+      }
+    },
+    {
+      "slug": "plate-carrier-vest",
+      "title": "Plate Carrier Vest",
+      "kind": "gear",
+      "line": "An olive vest with front pouches, straps and shoulder pads.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/574decc6-625b-47f4-9328-6af22ee247e8",
+      "view": {
+        "turn": -30,
+        "up": 18
+      }
+    },
+    {
+      "slug": "gas-mask",
+      "title": "Gas Mask",
+      "kind": "gear",
+      "line": "A black rubber mask with two round lenses and a filter.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/62e2a10b-353d-40a5-9fcc-09737f3b7cdc",
+      "view": {
+        "turn": -30,
+        "up": 18
+      }
+    },
+    {
+      "slug": "field-binoculars",
+      "title": "Field Binoculars",
+      "kind": "gear",
+      "line": "Rubber-armored green binoculars with coated lenses.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/9fab4f0f-1600-4523-9784-e5bdd816aaa2",
+      "view": {
+        "turn": -30,
+        "up": 18
+      }
+    },
+    {
+      "slug": "military-radio-backpack",
+      "title": "Military Radio Backpack",
+      "kind": "gear",
+      "line": "An olive field radio on a canvas pack, with a handset on a coiled cable and a short antenna.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/f8f9ceb7-0aa8-4082-9e7f-df9eca8c6bd1",
+      "view": {
+        "turn": -30,
+        "up": 18
+      }
+    },
+    {
+      "slug": "fuel-jerrycan",
+      "title": "Fuel Jerrycan",
+      "kind": "gear",
+      "line": "A scratched green fuel can with a folded metal seam and a screw cap.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/d8f770e7-dd90-4678-8bb2-5ca0c6c23c68",
+      "view": {
+        "turn": -30,
+        "up": 18
+      }
+    },
+    {
+      "slug": "sandbag-barricade",
+      "title": "Sandbag Barricade",
+      "kind": "gear",
+      "line": "A curved wall of stacked burlap sandbags, a little dusty and torn.",
+      "tripo": "https://studio.tripo3d.ai/3d-model/1f550efe-d710-4fec-bcac-7d67bf2cd2e0"
+    }
+  ]
+}

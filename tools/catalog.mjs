@@ -1,8 +1,14 @@
 // Reads every packs/*/pack.json and its models, and writes catalog.json at the root:
 // one flat list a page, a script or an agent can read without opening a GLB.
-// It also redraws the picture grid between the <!-- pieces --> marks of each README.
+// Packs and kinds come out in the order of KINDS below.
+// It also redraws each pack's picture grid between its <!-- pieces:<pack> --> marks in each README.
 import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
+
+const KINDS = {
+  "little-worlds": ["country", "building", "vehicle", "character", "nature"],
+  arsenal: ["handgun", "submachine", "rifle", "shotgun", "heavy", "explosive", "blade", "gear"],
+};
 
 const readGlb = (path) => {
   const buf = readFileSync(path);
@@ -14,8 +20,10 @@ const readGlb = (path) => {
   return { triangles: Math.round(triangles), bytes: buf.length, size };
 };
 
-const packs = readdirSync("packs", { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => {
-  const dir = `packs/${d.name}`;
+const names = readdirSync("packs", { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => d.name);
+for (const n of names) if (!KINDS[n]) throw new Error(`packs/${n}: add its kinds to KINDS in tools/catalog.mjs`);
+const packs = Object.keys(KINDS).filter((n) => names.includes(n)).map((name) => {
+  const dir = `packs/${name}`;
   const pack = JSON.parse(readFileSync(join(dir, "pack.json"), "utf8"));
   const items = pack.items.filter((i) => existsSync(join(dir, "models", `${i.slug}.glb`))).map((i) => {
     const full = readGlb(join(dir, "models", `${i.slug}.glb`));
@@ -36,11 +44,19 @@ for (const p of packs) console.log(p.slug, p.items.length, "pieces", (p.items.re
 const COLUMNS = 5;
 const cell = (i) =>
   `<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#${i.slug}"><img src="${i.preview}" width="150" alt="${i.title}"></a><br><a href="${i.full.file}">${i.title}</a></td>`;
-const order = ["country", "building", "vehicle", "character", "nature"];
-const all = packs[0].items.toSorted((a, b) => order.indexOf(a.kind) - order.indexOf(b.kind));
-const rows = [];
-for (let n = 0; n < all.length; n += COLUMNS) rows.push(`<tr>\n${all.slice(n, n + COLUMNS).map(cell).join("\n")}\n</tr>`);
+const grid = ({ slug, items }) => {
+  const order = KINDS[slug];
+  const all = items.toSorted((a, b) => order.indexOf(a.kind) - order.indexOf(b.kind));
+  const rows = [];
+  for (let n = 0; n < all.length; n += COLUMNS) rows.push(`<tr>\n${all.slice(n, n + COLUMNS).map(cell).join("\n")}\n</tr>`);
+  return `<!-- pieces:${slug} -->\n<table>\n${rows.join("\n")}\n</table>\n<!-- /pieces:${slug} -->`;
+};
 for (const file of ["README.md", "README.pt-BR.md"].filter(existsSync)) {
-  const text = readFileSync(file, "utf8");
-  writeFileSync(file, text.replace(/<!-- pieces -->[\s\S]*<!-- \/pieces -->/, `<!-- pieces -->\n<table>\n${rows.join("\n")}\n</table>\n<!-- /pieces -->`));
+  let text = readFileSync(file, "utf8");
+  for (const p of packs) {
+    const marks = new RegExp(`<!-- pieces:${p.slug} -->[\\s\\S]*<!-- /pieces:${p.slug} -->`);
+    if (!marks.test(text)) throw new Error(`${file}: no pieces:${p.slug} marks`);
+    text = text.replace(marks, () => grid(p));
+  }
+  writeFileSync(file, text);
 }

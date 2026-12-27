@@ -59,6 +59,18 @@ function reduce(target) {
   };
 }
 
+// "turn" in pack.json: degrees around the vertical axis. It points every barrel in a pack to +Z.
+function turn(degrees = 0) {
+  return (doc) => {
+    const half = (degrees * Math.PI) / 360;
+    for (const n of doc.getRoot().listNodes()) {
+      if (!n.getMesh() || !degrees) continue;
+      n.setRotation([0, Math.sin(half), 0, Math.cos(half)]);
+      clearNodeTransform(n);
+    }
+  };
+}
+
 mkdirSync(join(packDir, "models"), { recursive: true });
 let failed = 0;
 
@@ -81,6 +93,7 @@ for (const item of items) {
   await doc.transform(
     dequantize(), flatten(), joinMeshes(),
     quantize({ quantizePosition: 14, quantizeNormal: 8, quantizeTexcoord: 12 }), dequantize(), weld(),
+    turn(item.turn),
   );
 
   for (const { suffix, tris, px, quality } of LEVELS) {

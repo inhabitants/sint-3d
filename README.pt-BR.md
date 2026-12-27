@@ -8,9 +8,9 @@ Modelos 3D de graça pro seu jogo, site ou filme. Uso comercial liberado. O cré
 
 ## Little Worlds
 
-34 peças: nove países flutuantes, construções, veículos, criaturas e um bonsai.
+34 peças: nove países flutuantes, construções, veículos, criaturas e um bonsai. A história dos nove países está [no Behance](https://www.behance.net/gallery/260518949/Three-Days-in-Each-Country-Nine-Free-3D-Worlds), e os originais inteiros, de cinco milhões de triângulos, estão [no Hugging Face](https://huggingface.co/datasets/Sapiensinteticos/sint-3d).
 
-<!-- pieces -->
+<!-- pieces:little-worlds -->
 <table>
 <tr>
 <td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#hill-of-mailboxes"><img src="packs/little-worlds/previews/hill-of-mailboxes.webp" width="150" alt="The Hill of Mailboxes"></a><br><a href="packs/little-worlds/models/hill-of-mailboxes.glb">The Hill of Mailboxes</a></td>
@@ -61,7 +61,99 @@ Modelos 3D de graça pro seu jogo, site ou filme. Uso comercial liberado. O cré
 <td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#cherry-blossom-bonsai"><img src="packs/little-worlds/previews/cherry-blossom-bonsai.webp" width="150" alt="Cherry Blossom Bonsai"></a><br><a href="packs/little-worlds/models/cherry-blossom-bonsai.glb">Cherry Blossom Bonsai</a></td>
 </tr>
 </table>
-<!-- /pieces -->
+<!-- /pieces:little-worlds -->
+
+## Arsenal
+
+57 peças: pistolas, fuzis, escopetas, lançadores, granadas, lâminas e equipamento de campo, em estilo realista e sem nome de marca.
+
+![Uma parede de armas do pack Arsenal](site/img/arsenal.jpg)
+
+<!-- pieces:arsenal -->
+<table>
+<tr>
+<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#compact-pistol"><img src="packs/arsenal/previews/compact-pistol.webp" width="150" alt="Compact Pistol"></a><br><a href="packs/arsenal/models/compact-pistol.glb">Compact Pistol</a></td>
+<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#service-pistol"><img src="packs/arsenal/previews/service-pistol.webp" width="150" alt="Service Pistol"></a><br><a href="packs/arsenal/models/service-pistol.glb">Service Pistol</a></td>
+<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#suppressed-pistol"><img src="packs/arsenal/previews/suppressed-pistol.webp" width="150" alt="Suppressed Pistol"></a><br><a href="packs/arsenal/models/suppressed-pistol.glb">Suppressed Pistol</a></td>
+<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#hand-cannon"><img src="packs/arsenal/previews/hand-cannon.webp" width="150" alt="Hand Cannon"></a><br><a href="packs/arsenal/models/hand-cannon.glb">Hand Cannon</a></td>
+<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#steel-revolver"><img src="packs/arsenal/previews/steel-revolver.webp" width="150" alt="Steel Revolver"></a><br><a href="packs/arsenal/models/steel-revolver.glb">Steel Revolver</a></td>
+</tr>
+<tr>
+<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#snub-revolver"><img src="packs/arsenal/previews/snub-revolver.webp" width="150" alt="Snub Revolver"></a><br><a href="packs/arsenal/models/snub-revolver.glb">Snub Revolver</a></td>
+<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#western-revolver"><img src="packs/arsenal/previews/western-revolver.webp" width="150" alt="Western Revolver"></a><br><a href="packs/arsenal/models/western-revolver.glb">Western Revolver</a></td>
+<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#flintlock-pistol"><img src="packs/arsenal/previews/flintlock-pistol.webp" width="150" alt="Flintlock Pistol"></a><br><a href="packs/arsenal/models/flintlock-pistol.glb">Flintlock Pistol</a></td>
+<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#flare-gun"><img src="packs/arsenal/previews/flare-gun.webp" width="150" alt="Flare Gun"></a><br><a href="packs/arsenal/models/flare-gun.glb">Flare Gun</a></td>
+<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#machine-pistol"><img src="packs/arsenal/previews/machine-pistol.webp" width="150" alt="Machine Pistol"></a><br><a href="packs/arsenal/models/machine-pistol.glb">Machine Pistol</a></td>
+</tr>
+<tr>
+<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#compact-submachine-gun"><img src="packs/arsenal/previews/compact-submachine-gun.webp" width="150" alt="Compact Submachine Gun"></a><br><a href="packs/arsenal/models/compact-submachine-gun.glb">Compact Submachine Gun</a></td>
+<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#wire-stock-submachine-gun"><img src="packs/arsenal/previews/wire-stock-submachine-gun.webp" width="150" alt="Wire-Stock Submachine Gun"></a><br><a href="packs/arsenal/models/wire-stock-submachine-gun.glb">Wire-Stock Submachine Gun</a></td>
+<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#drum-submachine-gun"><img src="packs/arsenal/previews/drum-submachine-gun.webp" width="150" alt="Drum Submachine Gun"></a><br><a href="packs/arsenal/models/drum-submachine-gun.glb">Drum Submachine Gun</a></td>
+<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#tube-submachine-gun"><img src="packs/arsenal/previews/tube-submachine-gun.webp" width="150" alt="Tube Submachine Gun"></a><br><a href="packs/arsenal/models/tube-submachine-gun.glb">Tube Submachine Gun</a></td>
+<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#folding-stock-carbine"><img src="packs/arsenal/previews/folding-stock-carbine.webp" width="150" alt="Folding-Stock Carbine"></a><br><a href="packs/arsenal/models/folding-stock-carbine.glb">Folding-Stock Carbine</a></td>
+</tr>
+<tr>
+<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#top-loading-bullpup"><img src="packs/arsenal/previews/top-loading-bullpup.webp" width="150" alt="Top-Loading Bullpup"></a><br><a href="packs/arsenal/models/top-loading-bullpup.glb">Top-Loading Bullpup</a></td>
+<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#classic-assault-rifle"><img src="packs/arsenal/previews/classic-assault-rifle.webp" width="150" alt="Classic Assault Rifle"></a><br><a href="packs/arsenal/models/classic-assault-rifle.glb">Classic Assault Rifle</a></td>
+<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#tactical-carbine"><img src="packs/arsenal/previews/tactical-carbine.webp" width="150" alt="Tactical Carbine"></a><br><a href="packs/arsenal/models/tactical-carbine.glb">Tactical Carbine</a></td>
+<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#marksman-rifle"><img src="packs/arsenal/previews/marksman-rifle.webp" width="150" alt="Marksman Rifle"></a><br><a href="packs/arsenal/models/marksman-rifle.glb">Marksman Rifle</a></td>
+<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#bipod-rifle"><img src="packs/arsenal/previews/bipod-rifle.webp" width="150" alt="Bipod Rifle"></a><br><a href="packs/arsenal/models/bipod-rifle.glb">Bipod Rifle</a></td>
+</tr>
+<tr>
+<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#bolt-action-sniper"><img src="packs/arsenal/previews/bolt-action-sniper.webp" width="150" alt="Bolt-Action Sniper"></a><br><a href="packs/arsenal/models/bolt-action-sniper.glb">Bolt-Action Sniper</a></td>
+<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#hunting-rifle"><img src="packs/arsenal/previews/hunting-rifle.webp" width="150" alt="Hunting Rifle"></a><br><a href="packs/arsenal/models/hunting-rifle.glb">Hunting Rifle</a></td>
+<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#lever-action-rifle"><img src="packs/arsenal/previews/lever-action-rifle.webp" width="150" alt="Lever-Action Rifle"></a><br><a href="packs/arsenal/models/lever-action-rifle.glb">Lever-Action Rifle</a></td>
+<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#battle-rifle"><img src="packs/arsenal/previews/battle-rifle.webp" width="150" alt="Battle Rifle"></a><br><a href="packs/arsenal/models/battle-rifle.glb">Battle Rifle</a></td>
+<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#bullpup-rifle"><img src="packs/arsenal/previews/bullpup-rifle.webp" width="150" alt="Bullpup Rifle"></a><br><a href="packs/arsenal/models/bullpup-rifle.glb">Bullpup Rifle</a></td>
+</tr>
+<tr>
+<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#compact-rifle"><img src="packs/arsenal/previews/compact-rifle.webp" width="150" alt="Compact Rifle"></a><br><a href="packs/arsenal/models/compact-rifle.glb">Compact Rifle</a></td>
+<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#flintlock-musket"><img src="packs/arsenal/previews/flintlock-musket.webp" width="150" alt="Flintlock Musket"></a><br><a href="packs/arsenal/models/flintlock-musket.glb">Flintlock Musket</a></td>
+<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#pump-shotgun"><img src="packs/arsenal/previews/pump-shotgun.webp" width="150" alt="Pump Shotgun"></a><br><a href="packs/arsenal/models/pump-shotgun.glb">Pump Shotgun</a></td>
+<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#double-barrel-shotgun"><img src="packs/arsenal/previews/double-barrel-shotgun.webp" width="150" alt="Double-Barrel Shotgun"></a><br><a href="packs/arsenal/models/double-barrel-shotgun.glb">Double-Barrel Shotgun</a></td>
+<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#sawed-off-shotgun"><img src="packs/arsenal/previews/sawed-off-shotgun.webp" width="150" alt="Sawed-Off Shotgun"></a><br><a href="packs/arsenal/models/sawed-off-shotgun.glb">Sawed-Off Shotgun</a></td>
+</tr>
+<tr>
+<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#bullpup-shotgun"><img src="packs/arsenal/previews/bullpup-shotgun.webp" width="150" alt="Bullpup Shotgun"></a><br><a href="packs/arsenal/models/bullpup-shotgun.glb">Bullpup Shotgun</a></td>
+<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#drum-shotgun"><img src="packs/arsenal/previews/drum-shotgun.webp" width="150" alt="Drum Shotgun"></a><br><a href="packs/arsenal/models/drum-shotgun.glb">Drum Shotgun</a></td>
+<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#semi-auto-shotgun"><img src="packs/arsenal/previews/semi-auto-shotgun.webp" width="150" alt="Semi-Auto Shotgun"></a><br><a href="packs/arsenal/models/semi-auto-shotgun.glb">Semi-Auto Shotgun</a></td>
+<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#box-fed-machine-gun"><img src="packs/arsenal/previews/box-fed-machine-gun.webp" width="150" alt="Box-Fed Machine Gun"></a><br><a href="packs/arsenal/models/box-fed-machine-gun.glb">Box-Fed Machine Gun</a></td>
+<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#top-fed-machine-gun"><img src="packs/arsenal/previews/top-fed-machine-gun.webp" width="150" alt="Top-Fed Machine Gun"></a><br><a href="packs/arsenal/models/top-fed-machine-gun.glb">Top-Fed Machine Gun</a></td>
+</tr>
+<tr>
+<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#rotary-gun"><img src="packs/arsenal/previews/rotary-gun.webp" width="150" alt="Rotary Gun"></a><br><a href="packs/arsenal/models/rotary-gun.glb">Rotary Gun</a></td>
+<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#bazooka"><img src="packs/arsenal/previews/bazooka.webp" width="150" alt="Bazooka"></a><br><a href="packs/arsenal/models/bazooka.glb">Bazooka</a></td>
+<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#rocket-launcher"><img src="packs/arsenal/previews/rocket-launcher.webp" width="150" alt="Rocket Launcher"></a><br><a href="packs/arsenal/models/rocket-launcher.glb">Rocket Launcher</a></td>
+<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#grenade-launcher"><img src="packs/arsenal/previews/grenade-launcher.webp" width="150" alt="Grenade Launcher"></a><br><a href="packs/arsenal/models/grenade-launcher.glb">Grenade Launcher</a></td>
+<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#field-mortar"><img src="packs/arsenal/previews/field-mortar.webp" width="150" alt="Field Mortar"></a><br><a href="packs/arsenal/models/field-mortar.glb">Field Mortar</a></td>
+</tr>
+<tr>
+<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#frag-grenade"><img src="packs/arsenal/previews/frag-grenade.webp" width="150" alt="Frag Grenade"></a><br><a href="packs/arsenal/models/frag-grenade.glb">Frag Grenade</a></td>
+<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#smoke-grenade"><img src="packs/arsenal/previews/smoke-grenade.webp" width="150" alt="Smoke Grenade"></a><br><a href="packs/arsenal/models/smoke-grenade.glb">Smoke Grenade</a></td>
+<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#flashbang"><img src="packs/arsenal/previews/flashbang.webp" width="150" alt="Flashbang"></a><br><a href="packs/arsenal/models/flashbang.glb">Flashbang</a></td>
+<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#stick-grenade"><img src="packs/arsenal/previews/stick-grenade.webp" width="150" alt="Stick Grenade"></a><br><a href="packs/arsenal/models/stick-grenade.glb">Stick Grenade</a></td>
+<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#directional-mine"><img src="packs/arsenal/previews/directional-mine.webp" width="150" alt="Directional Mine"></a><br><a href="packs/arsenal/models/directional-mine.glb">Directional Mine</a></td>
+</tr>
+<tr>
+<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#demolition-charge"><img src="packs/arsenal/previews/demolition-charge.webp" width="150" alt="Demolition Charge"></a><br><a href="packs/arsenal/models/demolition-charge.glb">Demolition Charge</a></td>
+<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#combat-knife"><img src="packs/arsenal/previews/combat-knife.webp" width="150" alt="Combat Knife"></a><br><a href="packs/arsenal/models/combat-knife.glb">Combat Knife</a></td>
+<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#hand-axe"><img src="packs/arsenal/previews/hand-axe.webp" width="150" alt="Hand Axe"></a><br><a href="packs/arsenal/models/hand-axe.glb">Hand Axe</a></td>
+<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#ammo-crate"><img src="packs/arsenal/previews/ammo-crate.webp" width="150" alt="Ammo Crate"></a><br><a href="packs/arsenal/models/ammo-crate.glb">Ammo Crate</a></td>
+<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#field-medkit-case"><img src="packs/arsenal/previews/field-medkit-case.webp" width="150" alt="Field Medkit Case"></a><br><a href="packs/arsenal/models/field-medkit-case.glb">Field Medkit Case</a></td>
+</tr>
+<tr>
+<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#tactical-helmet"><img src="packs/arsenal/previews/tactical-helmet.webp" width="150" alt="Tactical Helmet"></a><br><a href="packs/arsenal/models/tactical-helmet.glb">Tactical Helmet</a></td>
+<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#plate-carrier-vest"><img src="packs/arsenal/previews/plate-carrier-vest.webp" width="150" alt="Plate Carrier Vest"></a><br><a href="packs/arsenal/models/plate-carrier-vest.glb">Plate Carrier Vest</a></td>
+<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#gas-mask"><img src="packs/arsenal/previews/gas-mask.webp" width="150" alt="Gas Mask"></a><br><a href="packs/arsenal/models/gas-mask.glb">Gas Mask</a></td>
+<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#field-binoculars"><img src="packs/arsenal/previews/field-binoculars.webp" width="150" alt="Field Binoculars"></a><br><a href="packs/arsenal/models/field-binoculars.glb">Field Binoculars</a></td>
+<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#military-radio-backpack"><img src="packs/arsenal/previews/military-radio-backpack.webp" width="150" alt="Military Radio Backpack"></a><br><a href="packs/arsenal/models/military-radio-backpack.glb">Military Radio Backpack</a></td>
+</tr>
+<tr>
+<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#fuel-jerrycan"><img src="packs/arsenal/previews/fuel-jerrycan.webp" width="150" alt="Fuel Jerrycan"></a><br><a href="packs/arsenal/models/fuel-jerrycan.glb">Fuel Jerrycan</a></td>
+<td align="center" width="20%"><a href="https://inhabitants.github.io/sint-3d/#sandbag-barricade"><img src="packs/arsenal/previews/sandbag-barricade.webp" width="150" alt="Sandbag Barricade"></a><br><a href="packs/arsenal/models/sandbag-barricade.glb">Sandbag Barricade</a></td>
+</tr>
+</table>
+<!-- /pieces:arsenal -->
 
 ## O que vem em cada arquivo
 
@@ -73,8 +165,9 @@ Modelos 3D de graça pro seu jogo, site ou filme. Uso comercial liberado. O cré
 - Uma malha e um material: cor, normal, rugosidade e metal.
 - glTF 2.0 puro, sem extensão. Blender, Godot, Unreal e three.js leem direto; a Unity precisa do pacote `glTFast`.
 - A origem fica no chão, no centro. O lado maior tem cerca de 1 unidade: escale pra sua cena.
-- Este pack não tem rig nem animação.
-- As costas são simples. Cada peça nasceu de uma imagem só, então o detalhe está na frente, e algumas (os telhados, a forja, a casa de gengibre) têm a parede de trás lisa.
+- Sem rig e sem animação. As armas são uma peça só: carregador, ferrolho e gatilho não se separam.
+- No Arsenal todo cano aponta pra +Z, então a rotação que serviu pra uma serve pras outras. Pistola e fuzil saem com o mesmo comprimento: escale cada uma pro seu personagem.
+- No Little Worlds as costas são simples. Cada peça nasceu de uma imagem só, então o detalhe está na frente, e algumas (os telhados, a forja, a casa de gengibre) têm a parede de trás lisa.
 
 ## Como usar
 
@@ -95,7 +188,7 @@ Script e agente: o [`catalog.json`](catalog.json) lista cada peça com arquivo, 
 ## Crédito
 
 ```
-"Little Worlds" 3D models by Sint.fyi, CC BY 4.0, https://github.com/inhabitants/sint-3d
+3D models by Sint.fyi, CC BY 4.0, https://github.com/inhabitants/sint-3d
 ```
 
 Vai onde os seus créditos já moram: a tela de créditos do jogo, o rodapé da página, a descrição do vídeo. O mesmo crédito está escrito dentro de cada arquivo, em `asset.copyright`.
@@ -104,8 +197,8 @@ Vai onde os seus créditos já moram: a tela de créditos do jogo, o rodapé da 
 
 São modelos feitos com IA, e cada arquivo diz isso por dentro.
 
-1. As imagens saem do [Sint Isometric](https://civitai.com/models/3054567), nosso modelo de estilo.
-2. O [Tripo](https://studio.tripo3d.ai/profile/borderless) transformou cada imagem numa malha de uns cinco milhões de triângulos.
+1. As imagens do Little Worlds saem do [Sint Isometric](https://huggingface.co/Sapiensinteticos/Krea-2-Sint-Isometric-LoRA), nosso modelo de estilo. Metade do Arsenal nasceu de texto, a outra metade de vistas de lado desenhadas no Krea 2.
+2. O [Tripo](https://studio.tripo3d.ai/profile/borderless) transformou cada uma numa malha de dois a cinco milhões de triângulos.
 3. O `tools/make-light.mjs` reduziu cada uma aos dois arquivos daqui. Olhamos peça por peça, frente e costas.
 
 Dá pra rodar a mesma etapa nos seus modelos:
